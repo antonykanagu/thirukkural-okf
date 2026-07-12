@@ -1,0 +1,88 @@
+---
+type: Theme
+title: "Deceit"
+title_ta: "வஞ்சம்"
+description: "Fraud, dishonesty, imposture, or betrayal of trust."
+---
+
+Fraud, dishonesty, imposture, or betrayal of trust.
+
+- [Kural 34](../kurals/0034.md) — Assertion of the Strength of Virtue
+- [Kural 91](../kurals/0091.md) — The Utterance of Pleasant Words
+- [Kural 120](../kurals/0120.md) — Impartiality
+- [Kural 143](../kurals/0143.md) — Not coveting another"s Wife
+- [Kural 182](../kurals/0182.md) — Not Backbiting
+- [Kural 183](../kurals/0183.md) — Not Backbiting
+- [Kural 188](../kurals/0188.md) — Not Backbiting
+- [Kural 262](../kurals/0262.md) — Penance
+- [Kural 271](../kurals/0271.md) — Imposture
+- [Kural 272](../kurals/0272.md) — Imposture
+- [Kural 273](../kurals/0273.md) — Imposture
+- [Kural 274](../kurals/0274.md) — Imposture
+- [Kural 275](../kurals/0275.md) — Imposture
+- [Kural 276](../kurals/0276.md) — Imposture
+- [Kural 277](../kurals/0277.md) — Imposture
+- [Kural 278](../kurals/0278.md) — Imposture
+- [Kural 279](../kurals/0279.md) — Imposture
+- [Kural 280](../kurals/0280.md) — Imposture
+- [Kural 281](../kurals/0281.md) — The Absence of Fraud
+- [Kural 282](../kurals/0282.md) — The Absence of Fraud
+- [Kural 283](../kurals/0283.md) — The Absence of Fraud
+- [Kural 284](../kurals/0284.md) — The Absence of Fraud
+- [Kural 285](../kurals/0285.md) — The Absence of Fraud
+- [Kural 286](../kurals/0286.md) — The Absence of Fraud
+- [Kural 287](../kurals/0287.md) — The Absence of Fraud
+- [Kural 288](../kurals/0288.md) — The Absence of Fraud
+- [Kural 289](../kurals/0289.md) — The Absence of Fraud
+- [Kural 290](../kurals/0290.md) — The Absence of Fraud
+- [Kural 292](../kurals/0292.md) — Veracity
+- [Kural 366](../kurals/0366.md) — Curbing of Desire
+- [Kural 440](../kurals/0440.md) — The Correction of Faults
+- [Kural 552](../kurals/0552.md) — The Cruel Sceptre
+- [Kural 585](../kurals/0585.md) — Detectives
+- [Kural 586](../kurals/0586.md) — Detectives
+- [Kural 590](../kurals/0590.md) — Detectives
+- [Kural 639](../kurals/0639.md) — The Office of Minister of state
+- [Kural 660](../kurals/0660.md) — Purity in Action
+- [Kural 663](../kurals/0663.md) — Power in Action
+- [Kural 786](../kurals/0786.md) — Friendship
+- [Kural 799](../kurals/0799.md) — Investigation in forming Friendships
+- [Kural 812](../kurals/0812.md) — Evil Friendship
+- [Kural 813](../kurals/0813.md) — Evil Friendship
+- [Kural 814](../kurals/0814.md) — Evil Friendship
+- [Kural 817](../kurals/0817.md) — Evil Friendship
+- [Kural 819](../kurals/0819.md) — Evil Friendship
+- [Kural 820](../kurals/0820.md) — Evil Friendship
+- [Kural 821](../kurals/0821.md) — Unreal Friendship
+- [Kural 822](../kurals/0822.md) — Unreal Friendship
+- [Kural 823](../kurals/0823.md) — Unreal Friendship
+- [Kural 824](../kurals/0824.md) — Unreal Friendship
+- [Kural 825](../kurals/0825.md) — Unreal Friendship
+- [Kural 826](../kurals/0826.md) — Unreal Friendship
+- [Kural 827](../kurals/0827.md) — Unreal Friendship
+- [Kural 828](../kurals/0828.md) — Unreal Friendship
+- [Kural 829](../kurals/0829.md) — Unreal Friendship
+- [Kural 830](../kurals/0830.md) — Unreal Friendship
+- [Kural 845](../kurals/0845.md) — Ignorance
+- [Kural 881](../kurals/0881.md) — Enmity within
+- [Kural 882](../kurals/0882.md) — Enmity within
+- [Kural 883](../kurals/0883.md) — Enmity within
+- [Kural 885](../kurals/0885.md) — Enmity within
+- [Kural 890](../kurals/0890.md) — Enmity within
+- [Kural 911](../kurals/0911.md) — Wanton Women
+- [Kural 912](../kurals/0912.md) — Wanton Women
+- [Kural 913](../kurals/0913.md) — Wanton Women
+- [Kural 918](../kurals/0918.md) — Wanton Women
+- [Kural 928](../kurals/0928.md) — Not Drinking Palm-Wine
+- [Kural 931](../kurals/0931.md) — Gambling
+- [Kural 938](../kurals/0938.md) — Gambling
+- [Kural 956](../kurals/0956.md) — Nobility
+- [Kural 1071](../kurals/1071.md) — Baseness
+- [Kural 1076](../kurals/1076.md) — Baseness
+- [Kural 1154](../kurals/1154.md) — Separation unendurable
+- [Kural 1165](../kurals/1165.md) — Complainings
+- [Kural 1209](../kurals/1209.md) — Sad Memories
+- [Kural 1258](../kurals/1258.md) — Reserve Overcome
+- [Kural 1271](../kurals/1271.md) — The Reading of the Signs
+- [Kural 1276](../kurals/1276.md) — The Reading of the Signs
+- [Kural 1319](../kurals/1319.md) — Feigned Anger

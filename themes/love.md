@@ -1,0 +1,254 @@
+---
+type: Theme
+title: "Love"
+title_ta: "அன்பு"
+description: "Affection, attachment, or deep emotional bond between persons."
+---
+
+Affection, attachment, or deep emotional bond between persons.
+
+- [Kural 45](../kurals/0045.md) — Domestic Life
+- [Kural 60](../kurals/0060.md) — The Worth of a Wife
+- [Kural 64](../kurals/0064.md) — The Wealth of Children
+- [Kural 65](../kurals/0065.md) — The Wealth of Children
+- [Kural 66](../kurals/0066.md) — The Wealth of Children
+- [Kural 71](../kurals/0071.md) — The Possession of Love
+- [Kural 72](../kurals/0072.md) — The Possession of Love
+- [Kural 73](../kurals/0073.md) — The Possession of Love
+- [Kural 74](../kurals/0074.md) — The Possession of Love
+- [Kural 75](../kurals/0075.md) — The Possession of Love
+- [Kural 76](../kurals/0076.md) — The Possession of Love
+- [Kural 78](../kurals/0078.md) — The Possession of Love
+- [Kural 79](../kurals/0079.md) — The Possession of Love
+- [Kural 80](../kurals/0080.md) — The Possession of Love
+- [Kural 522](../kurals/0522.md) — Cherishing Kinsmen
+- [Kural 807](../kurals/0807.md) — Familiarity
+- [Kural 1081](../kurals/1081.md) — The Pre-marital love
+- [Kural 1082](../kurals/1082.md) — The Pre-marital love
+- [Kural 1083](../kurals/1083.md) — The Pre-marital love
+- [Kural 1084](../kurals/1084.md) — The Pre-marital love
+- [Kural 1085](../kurals/1085.md) — The Pre-marital love
+- [Kural 1086](../kurals/1086.md) — The Pre-marital love
+- [Kural 1087](../kurals/1087.md) — The Pre-marital love
+- [Kural 1088](../kurals/1088.md) — The Pre-marital love
+- [Kural 1089](../kurals/1089.md) — The Pre-marital love
+- [Kural 1090](../kurals/1090.md) — The Pre-marital love
+- [Kural 1091](../kurals/1091.md) — Recognition of the Signs 
+- [Kural 1092](../kurals/1092.md) — Recognition of the Signs 
+- [Kural 1093](../kurals/1093.md) — Recognition of the Signs 
+- [Kural 1094](../kurals/1094.md) — Recognition of the Signs 
+- [Kural 1095](../kurals/1095.md) — Recognition of the Signs 
+- [Kural 1097](../kurals/1097.md) — Recognition of the Signs 
+- [Kural 1098](../kurals/1098.md) — Recognition of the Signs 
+- [Kural 1099](../kurals/1099.md) — Recognition of the Signs 
+- [Kural 1100](../kurals/1100.md) — Recognition of the Signs 
+- [Kural 1101](../kurals/1101.md) — Rejoicing in the Embrace
+- [Kural 1102](../kurals/1102.md) — Rejoicing in the Embrace
+- [Kural 1103](../kurals/1103.md) — Rejoicing in the Embrace
+- [Kural 1104](../kurals/1104.md) — Rejoicing in the Embrace
+- [Kural 1105](../kurals/1105.md) — Rejoicing in the Embrace
+- [Kural 1106](../kurals/1106.md) — Rejoicing in the Embrace
+- [Kural 1107](../kurals/1107.md) — Rejoicing in the Embrace
+- [Kural 1108](../kurals/1108.md) — Rejoicing in the Embrace
+- [Kural 1109](../kurals/1109.md) — Rejoicing in the Embrace
+- [Kural 1110](../kurals/1110.md) — Rejoicing in the Embrace
+- [Kural 1111](../kurals/1111.md) — The Praise of her Beauty
+- [Kural 1112](../kurals/1112.md) — The Praise of her Beauty
+- [Kural 1113](../kurals/1113.md) — The Praise of her Beauty
+- [Kural 1114](../kurals/1114.md) — The Praise of her Beauty
+- [Kural 1115](../kurals/1115.md) — The Praise of her Beauty
+- [Kural 1116](../kurals/1116.md) — The Praise of her Beauty
+- [Kural 1117](../kurals/1117.md) — The Praise of her Beauty
+- [Kural 1118](../kurals/1118.md) — The Praise of her Beauty
+- [Kural 1119](../kurals/1119.md) — The Praise of her Beauty
+- [Kural 1120](../kurals/1120.md) — The Praise of her Beauty
+- [Kural 1121](../kurals/1121.md) — Declaration of Love"s special Excellence
+- [Kural 1122](../kurals/1122.md) — Declaration of Love"s special Excellence
+- [Kural 1123](../kurals/1123.md) — Declaration of Love"s special Excellence
+- [Kural 1124](../kurals/1124.md) — Declaration of Love"s special Excellence
+- [Kural 1125](../kurals/1125.md) — Declaration of Love"s special Excellence
+- [Kural 1126](../kurals/1126.md) — Declaration of Love"s special Excellence
+- [Kural 1127](../kurals/1127.md) — Declaration of Love"s special Excellence
+- [Kural 1128](../kurals/1128.md) — Declaration of Love"s special Excellence
+- [Kural 1129](../kurals/1129.md) — Declaration of Love"s special Excellence
+- [Kural 1130](../kurals/1130.md) — Declaration of Love"s special Excellence
+- [Kural 1131](../kurals/1131.md) — The Abandonment of Reserve
+- [Kural 1132](../kurals/1132.md) — The Abandonment of Reserve
+- [Kural 1133](../kurals/1133.md) — The Abandonment of Reserve
+- [Kural 1135](../kurals/1135.md) — The Abandonment of Reserve
+- [Kural 1136](../kurals/1136.md) — The Abandonment of Reserve
+- [Kural 1138](../kurals/1138.md) — The Abandonment of Reserve
+- [Kural 1141](../kurals/1141.md) — The Announcement of the Rumour
+- [Kural 1142](../kurals/1142.md) — The Announcement of the Rumour
+- [Kural 1143](../kurals/1143.md) — The Announcement of the Rumour
+- [Kural 1144](../kurals/1144.md) — The Announcement of the Rumour
+- [Kural 1145](../kurals/1145.md) — The Announcement of the Rumour
+- [Kural 1146](../kurals/1146.md) — The Announcement of the Rumour
+- [Kural 1147](../kurals/1147.md) — The Announcement of the Rumour
+- [Kural 1149](../kurals/1149.md) — The Announcement of the Rumour
+- [Kural 1150](../kurals/1150.md) — The Announcement of the Rumour
+- [Kural 1151](../kurals/1151.md) — Separation unendurable
+- [Kural 1152](../kurals/1152.md) — Separation unendurable
+- [Kural 1153](../kurals/1153.md) — Separation unendurable
+- [Kural 1154](../kurals/1154.md) — Separation unendurable
+- [Kural 1155](../kurals/1155.md) — Separation unendurable
+- [Kural 1156](../kurals/1156.md) — Separation unendurable
+- [Kural 1157](../kurals/1157.md) — Separation unendurable
+- [Kural 1158](../kurals/1158.md) — Separation unendurable
+- [Kural 1159](../kurals/1159.md) — Separation unendurable
+- [Kural 1160](../kurals/1160.md) — Separation unendurable
+- [Kural 1161](../kurals/1161.md) — Complainings
+- [Kural 1162](../kurals/1162.md) — Complainings
+- [Kural 1163](../kurals/1163.md) — Complainings
+- [Kural 1164](../kurals/1164.md) — Complainings
+- [Kural 1166](../kurals/1166.md) — Complainings
+- [Kural 1167](../kurals/1167.md) — Complainings
+- [Kural 1168](../kurals/1168.md) — Complainings
+- [Kural 1170](../kurals/1170.md) — Complainings
+- [Kural 1171](../kurals/1171.md) — Eyes consumed with Grief
+- [Kural 1173](../kurals/1173.md) — Eyes consumed with Grief
+- [Kural 1174](../kurals/1174.md) — Eyes consumed with Grief
+- [Kural 1175](../kurals/1175.md) — Eyes consumed with Grief
+- [Kural 1176](../kurals/1176.md) — Eyes consumed with Grief
+- [Kural 1177](../kurals/1177.md) — Eyes consumed with Grief
+- [Kural 1178](../kurals/1178.md) — Eyes consumed with Grief
+- [Kural 1179](../kurals/1179.md) — Eyes consumed with Grief
+- [Kural 1181](../kurals/1181.md) — The Pallid Hue
+- [Kural 1182](../kurals/1182.md) — The Pallid Hue
+- [Kural 1183](../kurals/1183.md) — The Pallid Hue
+- [Kural 1184](../kurals/1184.md) — The Pallid Hue
+- [Kural 1185](../kurals/1185.md) — The Pallid Hue
+- [Kural 1186](../kurals/1186.md) — The Pallid Hue
+- [Kural 1187](../kurals/1187.md) — The Pallid Hue
+- [Kural 1188](../kurals/1188.md) — The Pallid Hue
+- [Kural 1189](../kurals/1189.md) — The Pallid Hue
+- [Kural 1190](../kurals/1190.md) — The Pallid Hue
+- [Kural 1191](../kurals/1191.md) — The Solitary Anguish
+- [Kural 1192](../kurals/1192.md) — The Solitary Anguish
+- [Kural 1193](../kurals/1193.md) — The Solitary Anguish
+- [Kural 1194](../kurals/1194.md) — The Solitary Anguish
+- [Kural 1195](../kurals/1195.md) — The Solitary Anguish
+- [Kural 1196](../kurals/1196.md) — The Solitary Anguish
+- [Kural 1197](../kurals/1197.md) — The Solitary Anguish
+- [Kural 1198](../kurals/1198.md) — The Solitary Anguish
+- [Kural 1199](../kurals/1199.md) — The Solitary Anguish
+- [Kural 1201](../kurals/1201.md) — Sad Memories
+- [Kural 1202](../kurals/1202.md) — Sad Memories
+- [Kural 1203](../kurals/1203.md) — Sad Memories
+- [Kural 1204](../kurals/1204.md) — Sad Memories
+- [Kural 1205](../kurals/1205.md) — Sad Memories
+- [Kural 1206](../kurals/1206.md) — Sad Memories
+- [Kural 1207](../kurals/1207.md) — Sad Memories
+- [Kural 1208](../kurals/1208.md) — Sad Memories
+- [Kural 1209](../kurals/1209.md) — Sad Memories
+- [Kural 1210](../kurals/1210.md) — Sad Memories
+- [Kural 1211](../kurals/1211.md) — The Visions of the Night
+- [Kural 1212](../kurals/1212.md) — The Visions of the Night
+- [Kural 1213](../kurals/1213.md) — The Visions of the Night
+- [Kural 1214](../kurals/1214.md) — The Visions of the Night
+- [Kural 1215](../kurals/1215.md) — The Visions of the Night
+- [Kural 1216](../kurals/1216.md) — The Visions of the Night
+- [Kural 1217](../kurals/1217.md) — The Visions of the Night
+- [Kural 1218](../kurals/1218.md) — The Visions of the Night
+- [Kural 1219](../kurals/1219.md) — The Visions of the Night
+- [Kural 1220](../kurals/1220.md) — The Visions of the Night
+- [Kural 1221](../kurals/1221.md) — Lamentations at Eventide
+- [Kural 1222](../kurals/1222.md) — Lamentations at Eventide
+- [Kural 1223](../kurals/1223.md) — Lamentations at Eventide
+- [Kural 1224](../kurals/1224.md) — Lamentations at Eventide
+- [Kural 1226](../kurals/1226.md) — Lamentations at Eventide
+- [Kural 1227](../kurals/1227.md) — Lamentations at Eventide
+- [Kural 1228](../kurals/1228.md) — Lamentations at Eventide
+- [Kural 1229](../kurals/1229.md) — Lamentations at Eventide
+- [Kural 1230](../kurals/1230.md) — Lamentations at Eventide
+- [Kural 1231](../kurals/1231.md) — Wasting Away
+- [Kural 1232](../kurals/1232.md) — Wasting Away
+- [Kural 1233](../kurals/1233.md) — Wasting Away
+- [Kural 1234](../kurals/1234.md) — Wasting Away
+- [Kural 1235](../kurals/1235.md) — Wasting Away
+- [Kural 1236](../kurals/1236.md) — Wasting Away
+- [Kural 1237](../kurals/1237.md) — Wasting Away
+- [Kural 1238](../kurals/1238.md) — Wasting Away
+- [Kural 1239](../kurals/1239.md) — Wasting Away
+- [Kural 1240](../kurals/1240.md) — Wasting Away
+- [Kural 1241](../kurals/1241.md) — Soliloquy
+- [Kural 1242](../kurals/1242.md) — Soliloquy
+- [Kural 1243](../kurals/1243.md) — Soliloquy
+- [Kural 1244](../kurals/1244.md) — Soliloquy
+- [Kural 1245](../kurals/1245.md) — Soliloquy
+- [Kural 1246](../kurals/1246.md) — Soliloquy
+- [Kural 1248](../kurals/1248.md) — Soliloquy
+- [Kural 1249](../kurals/1249.md) — Soliloquy
+- [Kural 1250](../kurals/1250.md) — Soliloquy
+- [Kural 1255](../kurals/1255.md) — Reserve Overcome
+- [Kural 1256](../kurals/1256.md) — Reserve Overcome
+- [Kural 1257](../kurals/1257.md) — Reserve Overcome
+- [Kural 1258](../kurals/1258.md) — Reserve Overcome
+- [Kural 1259](../kurals/1259.md) — Reserve Overcome
+- [Kural 1260](../kurals/1260.md) — Reserve Overcome
+- [Kural 1261](../kurals/1261.md) — Mutual Desire
+- [Kural 1262](../kurals/1262.md) — Mutual Desire
+- [Kural 1263](../kurals/1263.md) — Mutual Desire
+- [Kural 1264](../kurals/1264.md) — Mutual Desire
+- [Kural 1265](../kurals/1265.md) — Mutual Desire
+- [Kural 1266](../kurals/1266.md) — Mutual Desire
+- [Kural 1267](../kurals/1267.md) — Mutual Desire
+- [Kural 1268](../kurals/1268.md) — Mutual Desire
+- [Kural 1269](../kurals/1269.md) — Mutual Desire
+- [Kural 1270](../kurals/1270.md) — Mutual Desire
+- [Kural 1271](../kurals/1271.md) — The Reading of the Signs
+- [Kural 1272](../kurals/1272.md) — The Reading of the Signs
+- [Kural 1273](../kurals/1273.md) — The Reading of the Signs
+- [Kural 1274](../kurals/1274.md) — The Reading of the Signs
+- [Kural 1275](../kurals/1275.md) — The Reading of the Signs
+- [Kural 1276](../kurals/1276.md) — The Reading of the Signs
+- [Kural 1277](../kurals/1277.md) — The Reading of the Signs
+- [Kural 1278](../kurals/1278.md) — The Reading of the Signs
+- [Kural 1279](../kurals/1279.md) — The Reading of the Signs
+- [Kural 1280](../kurals/1280.md) — The Reading of the Signs
+- [Kural 1281](../kurals/1281.md) — Desire for Reunion
+- [Kural 1282](../kurals/1282.md) — Desire for Reunion
+- [Kural 1283](../kurals/1283.md) — Desire for Reunion
+- [Kural 1284](../kurals/1284.md) — Desire for Reunion
+- [Kural 1285](../kurals/1285.md) — Desire for Reunion
+- [Kural 1286](../kurals/1286.md) — Desire for Reunion
+- [Kural 1287](../kurals/1287.md) — Desire for Reunion
+- [Kural 1288](../kurals/1288.md) — Desire for Reunion
+- [Kural 1289](../kurals/1289.md) — Desire for Reunion
+- [Kural 1290](../kurals/1290.md) — Desire for Reunion
+- [Kural 1291](../kurals/1291.md) — Expostulation with Oneself
+- [Kural 1292](../kurals/1292.md) — Expostulation with Oneself
+- [Kural 1295](../kurals/1295.md) — Expostulation with Oneself
+- [Kural 1297](../kurals/1297.md) — Expostulation with Oneself
+- [Kural 1298](../kurals/1298.md) — Expostulation with Oneself
+- [Kural 1299](../kurals/1299.md) — Expostulation with Oneself
+- [Kural 1301](../kurals/1301.md) — Pouting
+- [Kural 1302](../kurals/1302.md) — Pouting
+- [Kural 1303](../kurals/1303.md) — Pouting
+- [Kural 1304](../kurals/1304.md) — Pouting
+- [Kural 1305](../kurals/1305.md) — Pouting
+- [Kural 1306](../kurals/1306.md) — Pouting
+- [Kural 1307](../kurals/1307.md) — Pouting
+- [Kural 1308](../kurals/1308.md) — Pouting
+- [Kural 1309](../kurals/1309.md) — Pouting
+- [Kural 1310](../kurals/1310.md) — Pouting
+- [Kural 1311](../kurals/1311.md) — Feigned Anger
+- [Kural 1312](../kurals/1312.md) — Feigned Anger
+- [Kural 1313](../kurals/1313.md) — Feigned Anger
+- [Kural 1314](../kurals/1314.md) — Feigned Anger
+- [Kural 1315](../kurals/1315.md) — Feigned Anger
+- [Kural 1316](../kurals/1316.md) — Feigned Anger
+- [Kural 1317](../kurals/1317.md) — Feigned Anger
+- [Kural 1318](../kurals/1318.md) — Feigned Anger
+- [Kural 1319](../kurals/1319.md) — Feigned Anger
+- [Kural 1320](../kurals/1320.md) — Feigned Anger
+- [Kural 1321](../kurals/1321.md) — The Pleasures of Temporary Variance
+- [Kural 1322](../kurals/1322.md) — The Pleasures of Temporary Variance
+- [Kural 1323](../kurals/1323.md) — The Pleasures of Temporary Variance
+- [Kural 1324](../kurals/1324.md) — The Pleasures of Temporary Variance
+- [Kural 1325](../kurals/1325.md) — The Pleasures of Temporary Variance
+- [Kural 1326](../kurals/1326.md) — The Pleasures of Temporary Variance
+- [Kural 1327](../kurals/1327.md) — The Pleasures of Temporary Variance
+- [Kural 1328](../kurals/1328.md) — The Pleasures of Temporary Variance
+- [Kural 1329](../kurals/1329.md) — The Pleasures of Temporary Variance
+- [Kural 1330](../kurals/1330.md) — The Pleasures of Temporary Variance

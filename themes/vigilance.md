@@ -1,0 +1,122 @@
+---
+type: Theme
+title: "Vigilance"
+title_ta: "விழிப்புணர்வு"
+description: "Alertness, watchfulness, or avoidance of negligence and carelessness."
+---
+
+Alertness, watchfulness, or avoidance of negligence and carelessness.
+
+- [Kural 210](../kurals/0210.md) — Dread of Evil Deeds
+- [Kural 335](../kurals/0335.md) — Instability
+- [Kural 383](../kurals/0383.md) — The Greatness of a King
+- [Kural 421](../kurals/0421.md) — The Possession of Knowledge
+- [Kural 429](../kurals/0429.md) — The Possession of Knowledge
+- [Kural 433](../kurals/0433.md) — The Correction of Faults
+- [Kural 434](../kurals/0434.md) — The Correction of Faults
+- [Kural 435](../kurals/0435.md) — The Correction of Faults
+- [Kural 440](../kurals/0440.md) — The Correction of Faults
+- [Kural 442](../kurals/0442.md) — Seeking the Aid of Great Men
+- [Kural 448](../kurals/0448.md) — Seeking the Aid of Great Men
+- [Kural 461](../kurals/0461.md) — Acting after due Consideration
+- [Kural 463](../kurals/0463.md) — Acting after due Consideration
+- [Kural 464](../kurals/0464.md) — Acting after due Consideration
+- [Kural 465](../kurals/0465.md) — Acting after due Consideration
+- [Kural 466](../kurals/0466.md) — Acting after due Consideration
+- [Kural 467](../kurals/0467.md) — Acting after due Consideration
+- [Kural 468](../kurals/0468.md) — Acting after due Consideration
+- [Kural 470](../kurals/0470.md) — Acting after due Consideration
+- [Kural 474](../kurals/0474.md) — The Knowledge of Power
+- [Kural 475](../kurals/0475.md) — The Knowledge of Power
+- [Kural 476](../kurals/0476.md) — The Knowledge of Power
+- [Kural 490](../kurals/0490.md) — Knowing the fitting Time
+- [Kural 491](../kurals/0491.md) — Knowing the Place
+- [Kural 492](../kurals/0492.md) — Knowing the Place
+- [Kural 493](../kurals/0493.md) — Knowing the Place
+- [Kural 499](../kurals/0499.md) — Knowing the Place
+- [Kural 509](../kurals/0509.md) — Selection and Confidence
+- [Kural 512](../kurals/0512.md) — Selection and Employment
+- [Kural 520](../kurals/0520.md) — Selection and Employment
+- [Kural 531](../kurals/0531.md) — Unforgetfulness
+- [Kural 532](../kurals/0532.md) — Unforgetfulness
+- [Kural 533](../kurals/0533.md) — Unforgetfulness
+- [Kural 534](../kurals/0534.md) — Unforgetfulness
+- [Kural 535](../kurals/0535.md) — Unforgetfulness
+- [Kural 536](../kurals/0536.md) — Unforgetfulness
+- [Kural 537](../kurals/0537.md) — Unforgetfulness
+- [Kural 539](../kurals/0539.md) — Unforgetfulness
+- [Kural 540](../kurals/0540.md) — Unforgetfulness
+- [Kural 542](../kurals/0542.md) — The Right Sceptre
+- [Kural 547](../kurals/0547.md) — The Right Sceptre
+- [Kural 549](../kurals/0549.md) — The Right Sceptre
+- [Kural 553](../kurals/0553.md) — The Cruel Sceptre
+- [Kural 560](../kurals/0560.md) — The Cruel Sceptre
+- [Kural 567](../kurals/0567.md) — Absence of Terrorism
+- [Kural 569](../kurals/0569.md) — Absence of Terrorism
+- [Kural 581](../kurals/0581.md) — Detectives
+- [Kural 582](../kurals/0582.md) — Detectives
+- [Kural 583](../kurals/0583.md) — Detectives
+- [Kural 584](../kurals/0584.md) — Detectives
+- [Kural 585](../kurals/0585.md) — Detectives
+- [Kural 586](../kurals/0586.md) — Detectives
+- [Kural 587](../kurals/0587.md) — Detectives
+- [Kural 588](../kurals/0588.md) — Detectives
+- [Kural 589](../kurals/0589.md) — Detectives
+- [Kural 590](../kurals/0590.md) — Detectives
+- [Kural 602](../kurals/0602.md) — Unsluggishness
+- [Kural 605](../kurals/0605.md) — Unsluggishness
+- [Kural 609](../kurals/0609.md) — Unsluggishness
+- [Kural 642](../kurals/0642.md) — Power of Speech
+- [Kural 645](../kurals/0645.md) — Power of Speech
+- [Kural 662](../kurals/0662.md) — Power in Action
+- [Kural 663](../kurals/0663.md) — Power in Action
+- [Kural 668](../kurals/0668.md) — Power in Action
+- [Kural 671](../kurals/0671.md) — Modes of Action
+- [Kural 672](../kurals/0672.md) — Modes of Action
+- [Kural 674](../kurals/0674.md) — Modes of Action
+- [Kural 676](../kurals/0676.md) — Modes of Action
+- [Kural 691](../kurals/0691.md) — Conduct in the Presence of the King
+- [Kural 693](../kurals/0693.md) — Conduct in the Presence of the King
+- [Kural 695](../kurals/0695.md) — Conduct in the Presence of the King
+- [Kural 734](../kurals/0734.md) — The Land
+- [Kural 735](../kurals/0735.md) — The Land
+- [Kural 736](../kurals/0736.md) — The Land
+- [Kural 737](../kurals/0737.md) — The Land
+- [Kural 738](../kurals/0738.md) — The Land
+- [Kural 741](../kurals/0741.md) — The Fortification
+- [Kural 742](../kurals/0742.md) — The Fortification
+- [Kural 743](../kurals/0743.md) — The Fortification
+- [Kural 744](../kurals/0744.md) — The Fortification
+- [Kural 745](../kurals/0745.md) — The Fortification
+- [Kural 746](../kurals/0746.md) — The Fortification
+- [Kural 747](../kurals/0747.md) — The Fortification
+- [Kural 748](../kurals/0748.md) — The Fortification
+- [Kural 749](../kurals/0749.md) — The Fortification
+- [Kural 761](../kurals/0761.md) — The Excellence of an Army
+- [Kural 764](../kurals/0764.md) — The Excellence of an Army
+- [Kural 765](../kurals/0765.md) — The Excellence of an Army
+- [Kural 766](../kurals/0766.md) — The Excellence of an Army
+- [Kural 767](../kurals/0767.md) — The Excellence of an Army
+- [Kural 774](../kurals/0774.md) — Military Spirit
+- [Kural 781](../kurals/0781.md) — Friendship
+- [Kural 824](../kurals/0824.md) — Unreal Friendship
+- [Kural 848](../kurals/0848.md) — Ignorance
+- [Kural 861](../kurals/0861.md) — The Might of Hatred
+- [Kural 867](../kurals/0867.md) — The Might of Hatred
+- [Kural 876](../kurals/0876.md) — Knowing the Quality of Hate
+- [Kural 877](../kurals/0877.md) — Knowing the Quality of Hate
+- [Kural 878](../kurals/0878.md) — Knowing the Quality of Hate
+- [Kural 879](../kurals/0879.md) — Knowing the Quality of Hate
+- [Kural 882](../kurals/0882.md) — Enmity within
+- [Kural 883](../kurals/0883.md) — Enmity within
+- [Kural 886](../kurals/0886.md) — Enmity within
+- [Kural 889](../kurals/0889.md) — Enmity within
+- [Kural 890](../kurals/0890.md) — Enmity within
+- [Kural 891](../kurals/0891.md) — Not Offending the Great
+- [Kural 942](../kurals/0942.md) — Medicine
+- [Kural 943](../kurals/0943.md) — Medicine
+- [Kural 944](../kurals/0944.md) — Medicine
+- [Kural 965](../kurals/0965.md) — Honour
+- [Kural 1030](../kurals/1030.md) — The Way of Maintaining the Family
+- [Kural 1038](../kurals/1038.md) — Farming
+- [Kural 1039](../kurals/1039.md) — Farming

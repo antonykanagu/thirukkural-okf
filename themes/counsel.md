@@ -1,0 +1,79 @@
+---
+type: Theme
+title: "Counsel"
+title_ta: "ஆலோசனை"
+description: "Advice, deliberation, or the role of ministers and advisors."
+---
+
+Advice, deliberation, or the role of ministers and advisors.
+
+- [Kural 381](../kurals/0381.md) — The Greatness of a King
+- [Kural 445](../kurals/0445.md) — Seeking the Aid of Great Men
+- [Kural 447](../kurals/0447.md) — Seeking the Aid of Great Men
+- [Kural 448](../kurals/0448.md) — Seeking the Aid of Great Men
+- [Kural 462](../kurals/0462.md) — Acting after due Consideration
+- [Kural 467](../kurals/0467.md) — Acting after due Consideration
+- [Kural 469](../kurals/0469.md) — Acting after due Consideration
+- [Kural 501](../kurals/0501.md) — Selection and Confidence
+- [Kural 504](../kurals/0504.md) — Selection and Confidence
+- [Kural 509](../kurals/0509.md) — Selection and Confidence
+- [Kural 511](../kurals/0511.md) — Selection and Employment
+- [Kural 515](../kurals/0515.md) — Selection and Employment
+- [Kural 517](../kurals/0517.md) — Selection and Employment
+- [Kural 518](../kurals/0518.md) — Selection and Employment
+- [Kural 520](../kurals/0520.md) — Selection and Employment
+- [Kural 543](../kurals/0543.md) — The Right Sceptre
+- [Kural 568](../kurals/0568.md) — Absence of Terrorism
+- [Kural 581](../kurals/0581.md) — Detectives
+- [Kural 588](../kurals/0588.md) — Detectives
+- [Kural 589](../kurals/0589.md) — Detectives
+- [Kural 631](../kurals/0631.md) — The Office of Minister of state
+- [Kural 632](../kurals/0632.md) — The Office of Minister of state
+- [Kural 633](../kurals/0633.md) — The Office of Minister of state
+- [Kural 634](../kurals/0634.md) — The Office of Minister of state
+- [Kural 635](../kurals/0635.md) — The Office of Minister of state
+- [Kural 636](../kurals/0636.md) — The Office of Minister of state
+- [Kural 637](../kurals/0637.md) — The Office of Minister of state
+- [Kural 638](../kurals/0638.md) — The Office of Minister of state
+- [Kural 639](../kurals/0639.md) — The Office of Minister of state
+- [Kural 640](../kurals/0640.md) — The Office of Minister of state
+- [Kural 648](../kurals/0648.md) — Power of Speech
+- [Kural 671](../kurals/0671.md) — Modes of Action
+- [Kural 675](../kurals/0675.md) — Modes of Action
+- [Kural 677](../kurals/0677.md) — Modes of Action
+- [Kural 678](../kurals/0678.md) — Modes of Action
+- [Kural 681](../kurals/0681.md) — The Envoy
+- [Kural 682](../kurals/0682.md) — The Envoy
+- [Kural 683](../kurals/0683.md) — The Envoy
+- [Kural 684](../kurals/0684.md) — The Envoy
+- [Kural 685](../kurals/0685.md) — The Envoy
+- [Kural 687](../kurals/0687.md) — The Envoy
+- [Kural 688](../kurals/0688.md) — The Envoy
+- [Kural 689](../kurals/0689.md) — The Envoy
+- [Kural 690](../kurals/0690.md) — The Envoy
+- [Kural 695](../kurals/0695.md) — Conduct in the Presence of the King
+- [Kural 696](../kurals/0696.md) — Conduct in the Presence of the King
+- [Kural 697](../kurals/0697.md) — Conduct in the Presence of the King
+- [Kural 703](../kurals/0703.md) — The Knowledge of Indications
+- [Kural 711](../kurals/0711.md) — The Knowledge of the Council Chamber
+- [Kural 712](../kurals/0712.md) — The Knowledge of the Council Chamber
+- [Kural 713](../kurals/0713.md) — The Knowledge of the Council Chamber
+- [Kural 714](../kurals/0714.md) — The Knowledge of the Council Chamber
+- [Kural 715](../kurals/0715.md) — The Knowledge of the Council Chamber
+- [Kural 716](../kurals/0716.md) — The Knowledge of the Council Chamber
+- [Kural 717](../kurals/0717.md) — The Knowledge of the Council Chamber
+- [Kural 718](../kurals/0718.md) — The Knowledge of the Council Chamber
+- [Kural 719](../kurals/0719.md) — The Knowledge of the Council Chamber
+- [Kural 720](../kurals/0720.md) — The Knowledge of the Council Chamber
+- [Kural 721](../kurals/0721.md) — Not to dread the Council
+- [Kural 722](../kurals/0722.md) — Not to dread the Council
+- [Kural 723](../kurals/0723.md) — Not to dread the Council
+- [Kural 724](../kurals/0724.md) — Not to dread the Council
+- [Kural 726](../kurals/0726.md) — Not to dread the Council
+- [Kural 727](../kurals/0727.md) — Not to dread the Council
+- [Kural 728](../kurals/0728.md) — Not to dread the Council
+- [Kural 729](../kurals/0729.md) — Not to dread the Council
+- [Kural 730](../kurals/0730.md) — Not to dread the Council
+- [Kural 770](../kurals/0770.md) — The Excellence of an Army
+- [Kural 847](../kurals/0847.md) — Ignorance
+- [Kural 875](../kurals/0875.md) — Knowing the Quality of Hate

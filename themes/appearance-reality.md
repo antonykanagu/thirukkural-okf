@@ -1,0 +1,137 @@
+---
+type: Theme
+title: "Appearance vs Reality"
+title_ta: "தோற்றமும் உண்மையும்"
+description: "Contrast between outward show and inner truth; hypocrisy or pretense."
+---
+
+Contrast between outward show and inner truth; hypocrisy or pretense.
+
+- [Kural 34](../kurals/0034.md) — Assertion of the Strength of Virtue
+- [Kural 37](../kurals/0037.md) — Assertion of the Strength of Virtue
+- [Kural 39](../kurals/0039.md) — Assertion of the Strength of Virtue
+- [Kural 71](../kurals/0071.md) — The Possession of Love
+- [Kural 79](../kurals/0079.md) — The Possession of Love
+- [Kural 80](../kurals/0080.md) — The Possession of Love
+- [Kural 93](../kurals/0093.md) — The Utterance of Pleasant Words
+- [Kural 134](../kurals/0134.md) — The Possession of Decorum
+- [Kural 140](../kurals/0140.md) — The Possession of Decorum
+- [Kural 182](../kurals/0182.md) — Not Backbiting
+- [Kural 185](../kurals/0185.md) — Not Backbiting
+- [Kural 221](../kurals/0221.md) — Giving
+- [Kural 249](../kurals/0249.md) — Compassion
+- [Kural 262](../kurals/0262.md) — Penance
+- [Kural 271](../kurals/0271.md) — Imposture
+- [Kural 272](../kurals/0272.md) — Imposture
+- [Kural 273](../kurals/0273.md) — Imposture
+- [Kural 274](../kurals/0274.md) — Imposture
+- [Kural 275](../kurals/0275.md) — Imposture
+- [Kural 276](../kurals/0276.md) — Imposture
+- [Kural 277](../kurals/0277.md) — Imposture
+- [Kural 278](../kurals/0278.md) — Imposture
+- [Kural 279](../kurals/0279.md) — Imposture
+- [Kural 280](../kurals/0280.md) — Imposture
+- [Kural 288](../kurals/0288.md) — The Absence of Fraud
+- [Kural 292](../kurals/0292.md) — Veracity
+- [Kural 298](../kurals/0298.md) — Veracity
+- [Kural 332](../kurals/0332.md) — Instability
+- [Kural 351](../kurals/0351.md) — Truth-Conciousness
+- [Kural 355](../kurals/0355.md) — Truth-Conciousness
+- [Kural 407](../kurals/0407.md) — Ignorance
+- [Kural 409](../kurals/0409.md) — Ignorance
+- [Kural 454](../kurals/0454.md) — Avoiding mean Associations
+- [Kural 479](../kurals/0479.md) — The Knowledge of Power
+- [Kural 514](../kurals/0514.md) — Selection and Employment
+- [Kural 565](../kurals/0565.md) — Absence of Terrorism
+- [Kural 573](../kurals/0573.md) — Benignity
+- [Kural 574](../kurals/0574.md) — Benignity
+- [Kural 575](../kurals/0575.md) — Benignity
+- [Kural 576](../kurals/0576.md) — Benignity
+- [Kural 577](../kurals/0577.md) — Benignity
+- [Kural 585](../kurals/0585.md) — Detectives
+- [Kural 586](../kurals/0586.md) — Detectives
+- [Kural 599](../kurals/0599.md) — Energy
+- [Kural 614](../kurals/0614.md) — Manly Effort
+- [Kural 650](../kurals/0650.md) — Power of Speech
+- [Kural 664](../kurals/0664.md) — Power in Action
+- [Kural 667](../kurals/0667.md) — Power in Action
+- [Kural 706](../kurals/0706.md) — The Knowledge of Indications
+- [Kural 707](../kurals/0707.md) — The Knowledge of Indications
+- [Kural 714](../kurals/0714.md) — The Knowledge of the Council Chamber
+- [Kural 750](../kurals/0750.md) — The Fortification
+- [Kural 751](../kurals/0751.md) — Way of Accumulating Wealth
+- [Kural 752](../kurals/0752.md) — Way of Accumulating Wealth
+- [Kural 763](../kurals/0763.md) — The Excellence of an Army
+- [Kural 768](../kurals/0768.md) — The Excellence of an Army
+- [Kural 786](../kurals/0786.md) — Friendship
+- [Kural 790](../kurals/0790.md) — Friendship
+- [Kural 811](../kurals/0811.md) — Evil Friendship
+- [Kural 812](../kurals/0812.md) — Evil Friendship
+- [Kural 817](../kurals/0817.md) — Evil Friendship
+- [Kural 819](../kurals/0819.md) — Evil Friendship
+- [Kural 820](../kurals/0820.md) — Evil Friendship
+- [Kural 821](../kurals/0821.md) — Unreal Friendship
+- [Kural 822](../kurals/0822.md) — Unreal Friendship
+- [Kural 823](../kurals/0823.md) — Unreal Friendship
+- [Kural 824](../kurals/0824.md) — Unreal Friendship
+- [Kural 825](../kurals/0825.md) — Unreal Friendship
+- [Kural 826](../kurals/0826.md) — Unreal Friendship
+- [Kural 827](../kurals/0827.md) — Unreal Friendship
+- [Kural 828](../kurals/0828.md) — Unreal Friendship
+- [Kural 829](../kurals/0829.md) — Unreal Friendship
+- [Kural 830](../kurals/0830.md) — Unreal Friendship
+- [Kural 834](../kurals/0834.md) — Folly
+- [Kural 840](../kurals/0840.md) — Folly
+- [Kural 844](../kurals/0844.md) — Ignorance
+- [Kural 845](../kurals/0845.md) — Ignorance
+- [Kural 846](../kurals/0846.md) — Ignorance
+- [Kural 849](../kurals/0849.md) — Ignorance
+- [Kural 850](../kurals/0850.md) — Ignorance
+- [Kural 882](../kurals/0882.md) — Enmity within
+- [Kural 887](../kurals/0887.md) — Enmity within
+- [Kural 890](../kurals/0890.md) — Enmity within
+- [Kural 911](../kurals/0911.md) — Wanton Women
+- [Kural 912](../kurals/0912.md) — Wanton Women
+- [Kural 913](../kurals/0913.md) — Wanton Women
+- [Kural 928](../kurals/0928.md) — Not Drinking Palm-Wine
+- [Kural 957](../kurals/0957.md) — Nobility
+- [Kural 958](../kurals/0958.md) — Nobility
+- [Kural 959](../kurals/0959.md) — Nobility
+- [Kural 972](../kurals/0972.md) — Greatness
+- [Kural 973](../kurals/0973.md) — Greatness
+- [Kural 978](../kurals/0978.md) — Greatness
+- [Kural 979](../kurals/0979.md) — Greatness
+- [Kural 982](../kurals/0982.md) — Perfectness
+- [Kural 993](../kurals/0993.md) — Courtesy
+- [Kural 997](../kurals/0997.md) — Courtesy
+- [Kural 1000](../kurals/1000.md) — Courtesy
+- [Kural 1012](../kurals/1012.md) — Shame
+- [Kural 1014](../kurals/1014.md) — Shame
+- [Kural 1020](../kurals/1020.md) — Shame
+- [Kural 1046](../kurals/1046.md) — Poverty
+- [Kural 1071](../kurals/1071.md) — Baseness
+- [Kural 1077](../kurals/1077.md) — Baseness
+- [Kural 1089](../kurals/1089.md) — The Pre-marital love
+- [Kural 1096](../kurals/1096.md) — Recognition of the Signs 
+- [Kural 1097](../kurals/1097.md) — Recognition of the Signs 
+- [Kural 1099](../kurals/1099.md) — Recognition of the Signs 
+- [Kural 1111](../kurals/1111.md) — The Praise of her Beauty
+- [Kural 1112](../kurals/1112.md) — The Praise of her Beauty
+- [Kural 1114](../kurals/1114.md) — The Praise of her Beauty
+- [Kural 1116](../kurals/1116.md) — The Praise of her Beauty
+- [Kural 1117](../kurals/1117.md) — The Praise of her Beauty
+- [Kural 1118](../kurals/1118.md) — The Praise of her Beauty
+- [Kural 1130](../kurals/1130.md) — Declaration of Love"s special Excellence
+- [Kural 1139](../kurals/1139.md) — The Abandonment of Reserve
+- [Kural 1148](../kurals/1148.md) — The Announcement of the Rumour
+- [Kural 1178](../kurals/1178.md) — Eyes consumed with Grief
+- [Kural 1180](../kurals/1180.md) — Eyes consumed with Grief
+- [Kural 1184](../kurals/1184.md) — The Pallid Hue
+- [Kural 1246](../kurals/1246.md) — Soliloquy
+- [Kural 1254](../kurals/1254.md) — Reserve Overcome
+- [Kural 1285](../kurals/1285.md) — Desire for Reunion
+- [Kural 1290](../kurals/1290.md) — Desire for Reunion
+- [Kural 1312](../kurals/1312.md) — Feigned Anger
+- [Kural 1317](../kurals/1317.md) — Feigned Anger
+- [Kural 1318](../kurals/1318.md) — Feigned Anger
+- [Kural 1320](../kurals/1320.md) — Feigned Anger

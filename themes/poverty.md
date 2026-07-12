@@ -1,0 +1,80 @@
+---
+type: Theme
+title: "Poverty"
+title_ta: "வறுமை"
+description: "Lack of material resources and its effects on dignity, behavior, or relationships."
+---
+
+Lack of material resources and its effects on dignity, behavior, or relationships.
+
+- [Kural 13](../kurals/0013.md) — The Blessing of Rain
+- [Kural 15](../kurals/0015.md) — The Blessing of Rain
+- [Kural 94](../kurals/0094.md) — The Utterance of Pleasant Words
+- [Kural 117](../kurals/0117.md) — Impartiality
+- [Kural 166](../kurals/0166.md) — Not Envying
+- [Kural 169](../kurals/0169.md) — Not Envying
+- [Kural 174](../kurals/0174.md) — Not Coveting
+- [Kural 205](../kurals/0205.md) — Dread of Evil Deeds
+- [Kural 218](../kurals/0218.md) — Duty to Society
+- [Kural 219](../kurals/0219.md) — Duty to Society
+- [Kural 221](../kurals/0221.md) — Giving
+- [Kural 223](../kurals/0223.md) — Giving
+- [Kural 224](../kurals/0224.md) — Giving
+- [Kural 226](../kurals/0226.md) — Giving
+- [Kural 230](../kurals/0230.md) — Giving
+- [Kural 232](../kurals/0232.md) — Renown
+- [Kural 247](../kurals/0247.md) — Compassion
+- [Kural 248](../kurals/0248.md) — Compassion
+- [Kural 270](../kurals/0270.md) — Penance
+- [Kural 330](../kurals/0330.md) — Not killing
+- [Kural 378](../kurals/0378.md) — Fate
+- [Kural 408](../kurals/0408.md) — Ignorance
+- [Kural 412](../kurals/0412.md) — Hearing
+- [Kural 521](../kurals/0521.md) — Cherishing Kinsmen
+- [Kural 558](../kurals/0558.md) — The Cruel Sceptre
+- [Kural 616](../kurals/0616.md) — Manly Effort
+- [Kural 626](../kurals/0626.md) — Hopefulness in Trouble
+- [Kural 656](../kurals/0656.md) — Purity in Action
+- [Kural 657](../kurals/0657.md) — Purity in Action
+- [Kural 752](../kurals/0752.md) — Way of Accumulating Wealth
+- [Kural 769](../kurals/0769.md) — The Excellence of an Army
+- [Kural 841](../kurals/0841.md) — Ignorance
+- [Kural 934](../kurals/0934.md) — Gambling
+- [Kural 935](../kurals/0935.md) — Gambling
+- [Kural 936](../kurals/0936.md) — Gambling
+- [Kural 955](../kurals/0955.md) — Nobility
+- [Kural 963](../kurals/0963.md) — Honour
+- [Kural 988](../kurals/0988.md) — Perfectness
+- [Kural 1010](../kurals/1010.md) — Wealth without Benefaction
+- [Kural 1035](../kurals/1035.md) — Farming
+- [Kural 1036](../kurals/1036.md) — Farming
+- [Kural 1040](../kurals/1040.md) — Farming
+- [Kural 1041](../kurals/1041.md) — Poverty
+- [Kural 1042](../kurals/1042.md) — Poverty
+- [Kural 1043](../kurals/1043.md) — Poverty
+- [Kural 1044](../kurals/1044.md) — Poverty
+- [Kural 1045](../kurals/1045.md) — Poverty
+- [Kural 1046](../kurals/1046.md) — Poverty
+- [Kural 1047](../kurals/1047.md) — Poverty
+- [Kural 1048](../kurals/1048.md) — Poverty
+- [Kural 1049](../kurals/1049.md) — Poverty
+- [Kural 1050](../kurals/1050.md) — Poverty
+- [Kural 1051](../kurals/1051.md) — Mendicancy
+- [Kural 1052](../kurals/1052.md) — Mendicancy
+- [Kural 1053](../kurals/1053.md) — Mendicancy
+- [Kural 1054](../kurals/1054.md) — Mendicancy
+- [Kural 1055](../kurals/1055.md) — Mendicancy
+- [Kural 1056](../kurals/1056.md) — Mendicancy
+- [Kural 1060](../kurals/1060.md) — Mendicancy
+- [Kural 1061](../kurals/1061.md) — The Dread of Mendicancy
+- [Kural 1062](../kurals/1062.md) — The Dread of Mendicancy
+- [Kural 1063](../kurals/1063.md) — The Dread of Mendicancy
+- [Kural 1064](../kurals/1064.md) — The Dread of Mendicancy
+- [Kural 1065](../kurals/1065.md) — The Dread of Mendicancy
+- [Kural 1066](../kurals/1066.md) — The Dread of Mendicancy
+- [Kural 1067](../kurals/1067.md) — The Dread of Mendicancy
+- [Kural 1068](../kurals/1068.md) — The Dread of Mendicancy
+- [Kural 1069](../kurals/1069.md) — The Dread of Mendicancy
+- [Kural 1070](../kurals/1070.md) — The Dread of Mendicancy
+- [Kural 1080](../kurals/1080.md) — Baseness
+- [Kural 1231](../kurals/1231.md) — Wasting Away

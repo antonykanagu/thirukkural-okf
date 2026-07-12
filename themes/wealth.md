@@ -1,0 +1,165 @@
+---
+type: Theme
+title: "Wealth"
+title_ta: "செல்வம்"
+description: "Material prosperity, its acquisition, use, loss, or moral implications."
+---
+
+Material prosperity, its acquisition, use, loss, or moral implications.
+
+- [Kural 11](../kurals/0011.md) — The Blessing of Rain
+- [Kural 12](../kurals/0012.md) — The Blessing of Rain
+- [Kural 13](../kurals/0013.md) — The Blessing of Rain
+- [Kural 14](../kurals/0014.md) — The Blessing of Rain
+- [Kural 15](../kurals/0015.md) — The Blessing of Rain
+- [Kural 16](../kurals/0016.md) — The Blessing of Rain
+- [Kural 17](../kurals/0017.md) — The Blessing of Rain
+- [Kural 18](../kurals/0018.md) — The Blessing of Rain
+- [Kural 19](../kurals/0019.md) — The Blessing of Rain
+- [Kural 20](../kurals/0020.md) — The Blessing of Rain
+- [Kural 31](../kurals/0031.md) — Assertion of the Strength of Virtue
+- [Kural 37](../kurals/0037.md) — Assertion of the Strength of Virtue
+- [Kural 44](../kurals/0044.md) — Domestic Life
+- [Kural 51](../kurals/0051.md) — The Worth of a Wife
+- [Kural 63](../kurals/0063.md) — The Wealth of Children
+- [Kural 83](../kurals/0083.md) — Hospitality
+- [Kural 84](../kurals/0084.md) — Hospitality
+- [Kural 85](../kurals/0085.md) — Hospitality
+- [Kural 88](../kurals/0088.md) — Hospitality
+- [Kural 89](../kurals/0089.md) — Hospitality
+- [Kural 94](../kurals/0094.md) — The Utterance of Pleasant Words
+- [Kural 112](../kurals/0112.md) — Impartiality
+- [Kural 113](../kurals/0113.md) — Impartiality
+- [Kural 120](../kurals/0120.md) — Impartiality
+- [Kural 122](../kurals/0122.md) — The Possession of Self-restraint
+- [Kural 125](../kurals/0125.md) — The Possession of Self-restraint
+- [Kural 167](../kurals/0167.md) — Not Envying
+- [Kural 168](../kurals/0168.md) — Not Envying
+- [Kural 169](../kurals/0169.md) — Not Envying
+- [Kural 170](../kurals/0170.md) — Not Envying
+- [Kural 171](../kurals/0171.md) — Not Coveting
+- [Kural 177](../kurals/0177.md) — Not Coveting
+- [Kural 178](../kurals/0178.md) — Not Coveting
+- [Kural 179](../kurals/0179.md) — Not Coveting
+- [Kural 212](../kurals/0212.md) — Duty to Society
+- [Kural 215](../kurals/0215.md) — Duty to Society
+- [Kural 216](../kurals/0216.md) — Duty to Society
+- [Kural 217](../kurals/0217.md) — Duty to Society
+- [Kural 220](../kurals/0220.md) — Duty to Society
+- [Kural 226](../kurals/0226.md) — Giving
+- [Kural 228](../kurals/0228.md) — Giving
+- [Kural 229](../kurals/0229.md) — Giving
+- [Kural 241](../kurals/0241.md) — Compassion
+- [Kural 247](../kurals/0247.md) — Compassion
+- [Kural 248](../kurals/0248.md) — Compassion
+- [Kural 252](../kurals/0252.md) — Abstinence from Flesh
+- [Kural 270](../kurals/0270.md) — Penance
+- [Kural 283](../kurals/0283.md) — The Absence of Fraud
+- [Kural 286](../kurals/0286.md) — The Absence of Fraud
+- [Kural 311](../kurals/0311.md) — Not doing Evil
+- [Kural 332](../kurals/0332.md) — Instability
+- [Kural 333](../kurals/0333.md) — Instability
+- [Kural 342](../kurals/0342.md) — Renunciation
+- [Kural 363](../kurals/0363.md) — Curbing of Desire
+- [Kural 371](../kurals/0371.md) — Fate
+- [Kural 372](../kurals/0372.md) — Fate
+- [Kural 374](../kurals/0374.md) — Fate
+- [Kural 375](../kurals/0375.md) — Fate
+- [Kural 377](../kurals/0377.md) — Fate
+- [Kural 381](../kurals/0381.md) — The Greatness of a King
+- [Kural 385](../kurals/0385.md) — The Greatness of a King
+- [Kural 400](../kurals/0400.md) — Learning
+- [Kural 408](../kurals/0408.md) — Ignorance
+- [Kural 411](../kurals/0411.md) — Hearing
+- [Kural 430](../kurals/0430.md) — The Possession of Knowledge
+- [Kural 432](../kurals/0432.md) — The Correction of Faults
+- [Kural 437](../kurals/0437.md) — The Correction of Faults
+- [Kural 438](../kurals/0438.md) — The Correction of Faults
+- [Kural 449](../kurals/0449.md) — Seeking the Aid of Great Men
+- [Kural 463](../kurals/0463.md) — Acting after due Consideration
+- [Kural 477](../kurals/0477.md) — The Knowledge of Power
+- [Kural 478](../kurals/0478.md) — The Knowledge of Power
+- [Kural 479](../kurals/0479.md) — The Knowledge of Power
+- [Kural 480](../kurals/0480.md) — The Knowledge of Power
+- [Kural 482](../kurals/0482.md) — Knowing the fitting Time
+- [Kural 512](../kurals/0512.md) — Selection and Employment
+- [Kural 519](../kurals/0519.md) — Selection and Employment
+- [Kural 522](../kurals/0522.md) — Cherishing Kinsmen
+- [Kural 523](../kurals/0523.md) — Cherishing Kinsmen
+- [Kural 524](../kurals/0524.md) — Cherishing Kinsmen
+- [Kural 545](../kurals/0545.md) — The Right Sceptre
+- [Kural 554](../kurals/0554.md) — The Cruel Sceptre
+- [Kural 555](../kurals/0555.md) — The Cruel Sceptre
+- [Kural 558](../kurals/0558.md) — The Cruel Sceptre
+- [Kural 565](../kurals/0565.md) — Absence of Terrorism
+- [Kural 566](../kurals/0566.md) — Absence of Terrorism
+- [Kural 591](../kurals/0591.md) — Energy
+- [Kural 592](../kurals/0592.md) — Energy
+- [Kural 593](../kurals/0593.md) — Energy
+- [Kural 594](../kurals/0594.md) — Energy
+- [Kural 603](../kurals/0603.md) — Unsluggishness
+- [Kural 604](../kurals/0604.md) — Unsluggishness
+- [Kural 606](../kurals/0606.md) — Unsluggishness
+- [Kural 616](../kurals/0616.md) — Manly Effort
+- [Kural 617](../kurals/0617.md) — Manly Effort
+- [Kural 626](../kurals/0626.md) — Hopefulness in Trouble
+- [Kural 644](../kurals/0644.md) — Power of Speech
+- [Kural 651](../kurals/0651.md) — Purity in Action
+- [Kural 657](../kurals/0657.md) — Purity in Action
+- [Kural 659](../kurals/0659.md) — Purity in Action
+- [Kural 660](../kurals/0660.md) — Purity in Action
+- [Kural 731](../kurals/0731.md) — The Land
+- [Kural 732](../kurals/0732.md) — The Land
+- [Kural 733](../kurals/0733.md) — The Land
+- [Kural 736](../kurals/0736.md) — The Land
+- [Kural 738](../kurals/0738.md) — The Land
+- [Kural 739](../kurals/0739.md) — The Land
+- [Kural 740](../kurals/0740.md) — The Land
+- [Kural 746](../kurals/0746.md) — The Fortification
+- [Kural 751](../kurals/0751.md) — Way of Accumulating Wealth
+- [Kural 752](../kurals/0752.md) — Way of Accumulating Wealth
+- [Kural 753](../kurals/0753.md) — Way of Accumulating Wealth
+- [Kural 754](../kurals/0754.md) — Way of Accumulating Wealth
+- [Kural 755](../kurals/0755.md) — Way of Accumulating Wealth
+- [Kural 756](../kurals/0756.md) — Way of Accumulating Wealth
+- [Kural 757](../kurals/0757.md) — Way of Accumulating Wealth
+- [Kural 758](../kurals/0758.md) — Way of Accumulating Wealth
+- [Kural 759](../kurals/0759.md) — Way of Accumulating Wealth
+- [Kural 760](../kurals/0760.md) — Way of Accumulating Wealth
+- [Kural 769](../kurals/0769.md) — The Excellence of an Army
+- [Kural 837](../kurals/0837.md) — Folly
+- [Kural 838](../kurals/0838.md) — Folly
+- [Kural 897](../kurals/0897.md) — Not Offending the Great
+- [Kural 911](../kurals/0911.md) — Wanton Women
+- [Kural 920](../kurals/0920.md) — Wanton Women
+- [Kural 925](../kurals/0925.md) — Not Drinking Palm-Wine
+- [Kural 932](../kurals/0932.md) — Gambling
+- [Kural 933](../kurals/0933.md) — Gambling
+- [Kural 934](../kurals/0934.md) — Gambling
+- [Kural 935](../kurals/0935.md) — Gambling
+- [Kural 936](../kurals/0936.md) — Gambling
+- [Kural 937](../kurals/0937.md) — Gambling
+- [Kural 938](../kurals/0938.md) — Gambling
+- [Kural 939](../kurals/0939.md) — Gambling
+- [Kural 954](../kurals/0954.md) — Nobility
+- [Kural 963](../kurals/0963.md) — Honour
+- [Kural 1000](../kurals/1000.md) — Courtesy
+- [Kural 1001](../kurals/1001.md) — Wealth without Benefaction
+- [Kural 1002](../kurals/1002.md) — Wealth without Benefaction
+- [Kural 1003](../kurals/1003.md) — Wealth without Benefaction
+- [Kural 1005](../kurals/1005.md) — Wealth without Benefaction
+- [Kural 1006](../kurals/1006.md) — Wealth without Benefaction
+- [Kural 1007](../kurals/1007.md) — Wealth without Benefaction
+- [Kural 1008](../kurals/1008.md) — Wealth without Benefaction
+- [Kural 1009](../kurals/1009.md) — Wealth without Benefaction
+- [Kural 1010](../kurals/1010.md) — Wealth without Benefaction
+- [Kural 1031](../kurals/1031.md) — Farming
+- [Kural 1033](../kurals/1033.md) — Farming
+- [Kural 1034](../kurals/1034.md) — Farming
+- [Kural 1036](../kurals/1036.md) — Farming
+- [Kural 1037](../kurals/1037.md) — Farming
+- [Kural 1040](../kurals/1040.md) — Farming
+- [Kural 1041](../kurals/1041.md) — Poverty
+- [Kural 1042](../kurals/1042.md) — Poverty
+- [Kural 1058](../kurals/1058.md) — Mendicancy
+- [Kural 1230](../kurals/1230.md) — Lamentations at Eventide

@@ -1,0 +1,144 @@
+---
+type: Theme
+title: "Harm"
+title_ta: "தீமை"
+description: "Injury, evil deeds, or actions that cause suffering to others."
+---
+
+Injury, evil deeds, or actions that cause suffering to others.
+
+- [Kural 32](../kurals/0032.md) — Assertion of the Strength of Virtue
+- [Kural 77](../kurals/0077.md) — The Possession of Love
+- [Kural 96](../kurals/0096.md) — The Utterance of Pleasant Words
+- [Kural 108](../kurals/0108.md) — Gratitude
+- [Kural 109](../kurals/0109.md) — Gratitude
+- [Kural 110](../kurals/0110.md) — Gratitude
+- [Kural 116](../kurals/0116.md) — Impartiality
+- [Kural 127](../kurals/0127.md) — The Possession of Self-restraint
+- [Kural 128](../kurals/0128.md) — The Possession of Self-restraint
+- [Kural 129](../kurals/0129.md) — The Possession of Self-restraint
+- [Kural 138](../kurals/0138.md) — The Possession of Decorum
+- [Kural 143](../kurals/0143.md) — Not coveting another"s Wife
+- [Kural 146](../kurals/0146.md) — Not coveting another"s Wife
+- [Kural 150](../kurals/0150.md) — Not coveting another"s Wife
+- [Kural 157](../kurals/0157.md) — The Possession of Patience, Forbearance
+- [Kural 163](../kurals/0163.md) — Not Envying
+- [Kural 164](../kurals/0164.md) — Not Envying
+- [Kural 165](../kurals/0165.md) — Not Envying
+- [Kural 168](../kurals/0168.md) — Not Envying
+- [Kural 171](../kurals/0171.md) — Not Coveting
+- [Kural 176](../kurals/0176.md) — Not Coveting
+- [Kural 177](../kurals/0177.md) — Not Coveting
+- [Kural 184](../kurals/0184.md) — Not Backbiting
+- [Kural 192](../kurals/0192.md) — Against Vain Speaking
+- [Kural 201](../kurals/0201.md) — Dread of Evil Deeds
+- [Kural 202](../kurals/0202.md) — Dread of Evil Deeds
+- [Kural 203](../kurals/0203.md) — Dread of Evil Deeds
+- [Kural 204](../kurals/0204.md) — Dread of Evil Deeds
+- [Kural 205](../kurals/0205.md) — Dread of Evil Deeds
+- [Kural 206](../kurals/0206.md) — Dread of Evil Deeds
+- [Kural 207](../kurals/0207.md) — Dread of Evil Deeds
+- [Kural 208](../kurals/0208.md) — Dread of Evil Deeds
+- [Kural 209](../kurals/0209.md) — Dread of Evil Deeds
+- [Kural 210](../kurals/0210.md) — Dread of Evil Deeds
+- [Kural 243](../kurals/0243.md) — Compassion
+- [Kural 244](../kurals/0244.md) — Compassion
+- [Kural 245](../kurals/0245.md) — Compassion
+- [Kural 246](../kurals/0246.md) — Compassion
+- [Kural 250](../kurals/0250.md) — Compassion
+- [Kural 251](../kurals/0251.md) — Abstinence from Flesh
+- [Kural 252](../kurals/0252.md) — Abstinence from Flesh
+- [Kural 253](../kurals/0253.md) — Abstinence from Flesh
+- [Kural 254](../kurals/0254.md) — Abstinence from Flesh
+- [Kural 255](../kurals/0255.md) — Abstinence from Flesh
+- [Kural 256](../kurals/0256.md) — Abstinence from Flesh
+- [Kural 257](../kurals/0257.md) — Abstinence from Flesh
+- [Kural 258](../kurals/0258.md) — Abstinence from Flesh
+- [Kural 259](../kurals/0259.md) — Abstinence from Flesh
+- [Kural 260](../kurals/0260.md) — Abstinence from Flesh
+- [Kural 261](../kurals/0261.md) — Penance
+- [Kural 274](../kurals/0274.md) — Imposture
+- [Kural 275](../kurals/0275.md) — Imposture
+- [Kural 282](../kurals/0282.md) — The Absence of Fraud
+- [Kural 284](../kurals/0284.md) — The Absence of Fraud
+- [Kural 285](../kurals/0285.md) — The Absence of Fraud
+- [Kural 289](../kurals/0289.md) — The Absence of Fraud
+- [Kural 290](../kurals/0290.md) — The Absence of Fraud
+- [Kural 291](../kurals/0291.md) — Veracity
+- [Kural 302](../kurals/0302.md) — Restraining Anger
+- [Kural 303](../kurals/0303.md) — Restraining Anger
+- [Kural 304](../kurals/0304.md) — Restraining Anger
+- [Kural 305](../kurals/0305.md) — Restraining Anger
+- [Kural 306](../kurals/0306.md) — Restraining Anger
+- [Kural 307](../kurals/0307.md) — Restraining Anger
+- [Kural 308](../kurals/0308.md) — Restraining Anger
+- [Kural 311](../kurals/0311.md) — Not doing Evil
+- [Kural 312](../kurals/0312.md) — Not doing Evil
+- [Kural 313](../kurals/0313.md) — Not doing Evil
+- [Kural 314](../kurals/0314.md) — Not doing Evil
+- [Kural 315](../kurals/0315.md) — Not doing Evil
+- [Kural 316](../kurals/0316.md) — Not doing Evil
+- [Kural 317](../kurals/0317.md) — Not doing Evil
+- [Kural 318](../kurals/0318.md) — Not doing Evil
+- [Kural 319](../kurals/0319.md) — Not doing Evil
+- [Kural 320](../kurals/0320.md) — Not doing Evil
+- [Kural 321](../kurals/0321.md) — Not killing
+- [Kural 323](../kurals/0323.md) — Not killing
+- [Kural 324](../kurals/0324.md) — Not killing
+- [Kural 325](../kurals/0325.md) — Not killing
+- [Kural 326](../kurals/0326.md) — Not killing
+- [Kural 327](../kurals/0327.md) — Not killing
+- [Kural 328](../kurals/0328.md) — Not killing
+- [Kural 329](../kurals/0329.md) — Not killing
+- [Kural 330](../kurals/0330.md) — Not killing
+- [Kural 366](../kurals/0366.md) — Curbing of Desire
+- [Kural 434](../kurals/0434.md) — The Correction of Faults
+- [Kural 549](../kurals/0549.md) — The Right Sceptre
+- [Kural 550](../kurals/0550.md) — The Right Sceptre
+- [Kural 551](../kurals/0551.md) — The Cruel Sceptre
+- [Kural 552](../kurals/0552.md) — The Cruel Sceptre
+- [Kural 555](../kurals/0555.md) — The Cruel Sceptre
+- [Kural 557](../kurals/0557.md) — The Cruel Sceptre
+- [Kural 558](../kurals/0558.md) — The Cruel Sceptre
+- [Kural 559](../kurals/0559.md) — The Cruel Sceptre
+- [Kural 563](../kurals/0563.md) — Absence of Terrorism
+- [Kural 564](../kurals/0564.md) — Absence of Terrorism
+- [Kural 567](../kurals/0567.md) — Absence of Terrorism
+- [Kural 570](../kurals/0570.md) — Absence of Terrorism
+- [Kural 572](../kurals/0572.md) — Benignity
+- [Kural 652](../kurals/0652.md) — Purity in Action
+- [Kural 655](../kurals/0655.md) — Purity in Action
+- [Kural 658](../kurals/0658.md) — Purity in Action
+- [Kural 659](../kurals/0659.md) — Purity in Action
+- [Kural 734](../kurals/0734.md) — The Land
+- [Kural 755](../kurals/0755.md) — Way of Accumulating Wealth
+- [Kural 818](../kurals/0818.md) — Evil Friendship
+- [Kural 835](../kurals/0835.md) — Folly
+- [Kural 843](../kurals/0843.md) — Ignorance
+- [Kural 847](../kurals/0847.md) — Ignorance
+- [Kural 851](../kurals/0851.md) — Hostility
+- [Kural 852](../kurals/0852.md) — Hostility
+- [Kural 860](../kurals/0860.md) — Hostility
+- [Kural 867](../kurals/0867.md) — The Might of Hatred
+- [Kural 871](../kurals/0871.md) — Knowing the Quality of Hate
+- [Kural 881](../kurals/0881.md) — Enmity within
+- [Kural 884](../kurals/0884.md) — Enmity within
+- [Kural 885](../kurals/0885.md) — Enmity within
+- [Kural 886](../kurals/0886.md) — Enmity within
+- [Kural 888](../kurals/0888.md) — Enmity within
+- [Kural 889](../kurals/0889.md) — Enmity within
+- [Kural 892](../kurals/0892.md) — Not Offending the Great
+- [Kural 893](../kurals/0893.md) — Not Offending the Great
+- [Kural 894](../kurals/0894.md) — Not Offending the Great
+- [Kural 896](../kurals/0896.md) — Not Offending the Great
+- [Kural 898](../kurals/0898.md) — Not Offending the Great
+- [Kural 899](../kurals/0899.md) — Not Offending the Great
+- [Kural 900](../kurals/0900.md) — Not Offending the Great
+- [Kural 926](../kurals/0926.md) — Not Drinking Palm-Wine
+- [Kural 936](../kurals/0936.md) — Gambling
+- [Kural 938](../kurals/0938.md) — Gambling
+- [Kural 977](../kurals/0977.md) — Greatness
+- [Kural 987](../kurals/0987.md) — Perfectness
+- [Kural 1008](../kurals/1008.md) — Wealth without Benefaction
+- [Kural 1042](../kurals/1042.md) — Poverty
+- [Kural 1045](../kurals/1045.md) — Poverty

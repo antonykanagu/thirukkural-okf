@@ -1,0 +1,106 @@
+---
+type: Theme
+title: "Friendship"
+title_ta: "நட்பு"
+description: "The nature, formation, maintenance, or betrayal of companionship and alliance."
+---
+
+The nature, formation, maintenance, or betrayal of companionship and alliance.
+
+- [Kural 74](../kurals/0074.md) — The Possession of Love
+- [Kural 106](../kurals/0106.md) — Gratitude
+- [Kural 107](../kurals/0107.md) — Gratitude
+- [Kural 143](../kurals/0143.md) — Not coveting another"s Wife
+- [Kural 187](../kurals/0187.md) — Not Backbiting
+- [Kural 188](../kurals/0188.md) — Not Backbiting
+- [Kural 192](../kurals/0192.md) — Against Vain Speaking
+- [Kural 264](../kurals/0264.md) — Penance
+- [Kural 306](../kurals/0306.md) — Restraining Anger
+- [Kural 381](../kurals/0381.md) — The Greatness of a King
+- [Kural 394](../kurals/0394.md) — Learning
+- [Kural 425](../kurals/0425.md) — The Possession of Knowledge
+- [Kural 441](../kurals/0441.md) — Seeking the Aid of Great Men
+- [Kural 442](../kurals/0442.md) — Seeking the Aid of Great Men
+- [Kural 443](../kurals/0443.md) — Seeking the Aid of Great Men
+- [Kural 444](../kurals/0444.md) — Seeking the Aid of Great Men
+- [Kural 446](../kurals/0446.md) — Seeking the Aid of Great Men
+- [Kural 447](../kurals/0447.md) — Seeking the Aid of Great Men
+- [Kural 449](../kurals/0449.md) — Seeking the Aid of Great Men
+- [Kural 450](../kurals/0450.md) — Seeking the Aid of Great Men
+- [Kural 451](../kurals/0451.md) — Avoiding mean Associations
+- [Kural 452](../kurals/0452.md) — Avoiding mean Associations
+- [Kural 453](../kurals/0453.md) — Avoiding mean Associations
+- [Kural 454](../kurals/0454.md) — Avoiding mean Associations
+- [Kural 455](../kurals/0455.md) — Avoiding mean Associations
+- [Kural 456](../kurals/0456.md) — Avoiding mean Associations
+- [Kural 457](../kurals/0457.md) — Avoiding mean Associations
+- [Kural 458](../kurals/0458.md) — Avoiding mean Associations
+- [Kural 459](../kurals/0459.md) — Avoiding mean Associations
+- [Kural 460](../kurals/0460.md) — Avoiding mean Associations
+- [Kural 529](../kurals/0529.md) — Cherishing Kinsmen
+- [Kural 580](../kurals/0580.md) — Benignity
+- [Kural 633](../kurals/0633.md) — The Office of Minister of state
+- [Kural 651](../kurals/0651.md) — Purity in Action
+- [Kural 679](../kurals/0679.md) — Modes of Action
+- [Kural 700](../kurals/0700.md) — Conduct in the Presence of the King
+- [Kural 709](../kurals/0709.md) — The Knowledge of Indications
+- [Kural 781](../kurals/0781.md) — Friendship
+- [Kural 782](../kurals/0782.md) — Friendship
+- [Kural 783](../kurals/0783.md) — Friendship
+- [Kural 784](../kurals/0784.md) — Friendship
+- [Kural 785](../kurals/0785.md) — Friendship
+- [Kural 786](../kurals/0786.md) — Friendship
+- [Kural 787](../kurals/0787.md) — Friendship
+- [Kural 788](../kurals/0788.md) — Friendship
+- [Kural 789](../kurals/0789.md) — Friendship
+- [Kural 790](../kurals/0790.md) — Friendship
+- [Kural 791](../kurals/0791.md) — Investigation in forming Friendships
+- [Kural 792](../kurals/0792.md) — Investigation in forming Friendships
+- [Kural 793](../kurals/0793.md) — Investigation in forming Friendships
+- [Kural 794](../kurals/0794.md) — Investigation in forming Friendships
+- [Kural 795](../kurals/0795.md) — Investigation in forming Friendships
+- [Kural 796](../kurals/0796.md) — Investigation in forming Friendships
+- [Kural 797](../kurals/0797.md) — Investigation in forming Friendships
+- [Kural 798](../kurals/0798.md) — Investigation in forming Friendships
+- [Kural 799](../kurals/0799.md) — Investigation in forming Friendships
+- [Kural 800](../kurals/0800.md) — Investigation in forming Friendships
+- [Kural 801](../kurals/0801.md) — Familiarity
+- [Kural 802](../kurals/0802.md) — Familiarity
+- [Kural 803](../kurals/0803.md) — Familiarity
+- [Kural 804](../kurals/0804.md) — Familiarity
+- [Kural 805](../kurals/0805.md) — Familiarity
+- [Kural 806](../kurals/0806.md) — Familiarity
+- [Kural 807](../kurals/0807.md) — Familiarity
+- [Kural 808](../kurals/0808.md) — Familiarity
+- [Kural 809](../kurals/0809.md) — Familiarity
+- [Kural 810](../kurals/0810.md) — Familiarity
+- [Kural 811](../kurals/0811.md) — Evil Friendship
+- [Kural 812](../kurals/0812.md) — Evil Friendship
+- [Kural 813](../kurals/0813.md) — Evil Friendship
+- [Kural 814](../kurals/0814.md) — Evil Friendship
+- [Kural 815](../kurals/0815.md) — Evil Friendship
+- [Kural 816](../kurals/0816.md) — Evil Friendship
+- [Kural 817](../kurals/0817.md) — Evil Friendship
+- [Kural 818](../kurals/0818.md) — Evil Friendship
+- [Kural 819](../kurals/0819.md) — Evil Friendship
+- [Kural 820](../kurals/0820.md) — Evil Friendship
+- [Kural 821](../kurals/0821.md) — Unreal Friendship
+- [Kural 822](../kurals/0822.md) — Unreal Friendship
+- [Kural 823](../kurals/0823.md) — Unreal Friendship
+- [Kural 824](../kurals/0824.md) — Unreal Friendship
+- [Kural 825](../kurals/0825.md) — Unreal Friendship
+- [Kural 826](../kurals/0826.md) — Unreal Friendship
+- [Kural 828](../kurals/0828.md) — Unreal Friendship
+- [Kural 829](../kurals/0829.md) — Unreal Friendship
+- [Kural 830](../kurals/0830.md) — Unreal Friendship
+- [Kural 839](../kurals/0839.md) — Folly
+- [Kural 860](../kurals/0860.md) — Hostility
+- [Kural 862](../kurals/0862.md) — The Might of Hatred
+- [Kural 868](../kurals/0868.md) — The Might of Hatred
+- [Kural 874](../kurals/0874.md) — Knowing the Quality of Hate
+- [Kural 908](../kurals/0908.md) — Being led by Women
+- [Kural 999](../kurals/0999.md) — Courtesy
+- [Kural 1096](../kurals/1096.md) — Recognition of the Signs 
+- [Kural 1158](../kurals/1158.md) — Separation unendurable
+- [Kural 1165](../kurals/1165.md) — Complainings
+- [Kural 1293](../kurals/1293.md) — Expostulation with Oneself

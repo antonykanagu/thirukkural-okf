@@ -1,0 +1,104 @@
+---
+type: Theme
+title: "Reading Signs"
+title_ta: "குறிப்பறிதல்"
+description: "Interpreting non-verbal cues, hints, or indirect expressions of thought or feeling."
+---
+
+Interpreting non-verbal cues, hints, or indirect expressions of thought or feeling.
+
+- [Kural 71](../kurals/0071.md) — The Possession of Love
+- [Kural 90](../kurals/0090.md) — Hospitality
+- [Kural 696](../kurals/0696.md) — Conduct in the Presence of the King
+- [Kural 701](../kurals/0701.md) — The Knowledge of Indications
+- [Kural 702](../kurals/0702.md) — The Knowledge of Indications
+- [Kural 703](../kurals/0703.md) — The Knowledge of Indications
+- [Kural 704](../kurals/0704.md) — The Knowledge of Indications
+- [Kural 705](../kurals/0705.md) — The Knowledge of Indications
+- [Kural 706](../kurals/0706.md) — The Knowledge of Indications
+- [Kural 707](../kurals/0707.md) — The Knowledge of Indications
+- [Kural 708](../kurals/0708.md) — The Knowledge of Indications
+- [Kural 709](../kurals/0709.md) — The Knowledge of Indications
+- [Kural 710](../kurals/0710.md) — The Knowledge of Indications
+- [Kural 1081](../kurals/1081.md) — The Pre-marital love
+- [Kural 1082](../kurals/1082.md) — The Pre-marital love
+- [Kural 1084](../kurals/1084.md) — The Pre-marital love
+- [Kural 1085](../kurals/1085.md) — The Pre-marital love
+- [Kural 1086](../kurals/1086.md) — The Pre-marital love
+- [Kural 1090](../kurals/1090.md) — The Pre-marital love
+- [Kural 1091](../kurals/1091.md) — Recognition of the Signs 
+- [Kural 1092](../kurals/1092.md) — Recognition of the Signs 
+- [Kural 1093](../kurals/1093.md) — Recognition of the Signs 
+- [Kural 1094](../kurals/1094.md) — Recognition of the Signs 
+- [Kural 1095](../kurals/1095.md) — Recognition of the Signs 
+- [Kural 1096](../kurals/1096.md) — Recognition of the Signs 
+- [Kural 1097](../kurals/1097.md) — Recognition of the Signs 
+- [Kural 1098](../kurals/1098.md) — Recognition of the Signs 
+- [Kural 1099](../kurals/1099.md) — Recognition of the Signs 
+- [Kural 1100](../kurals/1100.md) — Recognition of the Signs 
+- [Kural 1105](../kurals/1105.md) — Rejoicing in the Embrace
+- [Kural 1109](../kurals/1109.md) — Rejoicing in the Embrace
+- [Kural 1123](../kurals/1123.md) — Declaration of Love"s special Excellence
+- [Kural 1126](../kurals/1126.md) — Declaration of Love"s special Excellence
+- [Kural 1127](../kurals/1127.md) — Declaration of Love"s special Excellence
+- [Kural 1128](../kurals/1128.md) — Declaration of Love"s special Excellence
+- [Kural 1129](../kurals/1129.md) — Declaration of Love"s special Excellence
+- [Kural 1141](../kurals/1141.md) — The Announcement of the Rumour
+- [Kural 1143](../kurals/1143.md) — The Announcement of the Rumour
+- [Kural 1145](../kurals/1145.md) — The Announcement of the Rumour
+- [Kural 1150](../kurals/1150.md) — The Announcement of the Rumour
+- [Kural 1157](../kurals/1157.md) — Separation unendurable
+- [Kural 1171](../kurals/1171.md) — Eyes consumed with Grief
+- [Kural 1180](../kurals/1180.md) — Eyes consumed with Grief
+- [Kural 1182](../kurals/1182.md) — The Pallid Hue
+- [Kural 1184](../kurals/1184.md) — The Pallid Hue
+- [Kural 1185](../kurals/1185.md) — The Pallid Hue
+- [Kural 1186](../kurals/1186.md) — The Pallid Hue
+- [Kural 1187](../kurals/1187.md) — The Pallid Hue
+- [Kural 1200](../kurals/1200.md) — The Solitary Anguish
+- [Kural 1203](../kurals/1203.md) — Sad Memories
+- [Kural 1212](../kurals/1212.md) — The Visions of the Night
+- [Kural 1214](../kurals/1214.md) — The Visions of the Night
+- [Kural 1218](../kurals/1218.md) — The Visions of the Night
+- [Kural 1219](../kurals/1219.md) — The Visions of the Night
+- [Kural 1220](../kurals/1220.md) — The Visions of the Night
+- [Kural 1232](../kurals/1232.md) — Wasting Away
+- [Kural 1233](../kurals/1233.md) — Wasting Away
+- [Kural 1235](../kurals/1235.md) — Wasting Away
+- [Kural 1238](../kurals/1238.md) — Wasting Away
+- [Kural 1239](../kurals/1239.md) — Wasting Away
+- [Kural 1240](../kurals/1240.md) — Wasting Away
+- [Kural 1253](../kurals/1253.md) — Reserve Overcome
+- [Kural 1261](../kurals/1261.md) — Mutual Desire
+- [Kural 1262](../kurals/1262.md) — Mutual Desire
+- [Kural 1264](../kurals/1264.md) — Mutual Desire
+- [Kural 1265](../kurals/1265.md) — Mutual Desire
+- [Kural 1271](../kurals/1271.md) — The Reading of the Signs
+- [Kural 1272](../kurals/1272.md) — The Reading of the Signs
+- [Kural 1273](../kurals/1273.md) — The Reading of the Signs
+- [Kural 1274](../kurals/1274.md) — The Reading of the Signs
+- [Kural 1275](../kurals/1275.md) — The Reading of the Signs
+- [Kural 1276](../kurals/1276.md) — The Reading of the Signs
+- [Kural 1277](../kurals/1277.md) — The Reading of the Signs
+- [Kural 1278](../kurals/1278.md) — The Reading of the Signs
+- [Kural 1279](../kurals/1279.md) — The Reading of the Signs
+- [Kural 1280](../kurals/1280.md) — The Reading of the Signs
+- [Kural 1290](../kurals/1290.md) — Desire for Reunion
+- [Kural 1301](../kurals/1301.md) — Pouting
+- [Kural 1304](../kurals/1304.md) — Pouting
+- [Kural 1305](../kurals/1305.md) — Pouting
+- [Kural 1306](../kurals/1306.md) — Pouting
+- [Kural 1308](../kurals/1308.md) — Pouting
+- [Kural 1309](../kurals/1309.md) — Pouting
+- [Kural 1312](../kurals/1312.md) — Feigned Anger
+- [Kural 1313](../kurals/1313.md) — Feigned Anger
+- [Kural 1314](../kurals/1314.md) — Feigned Anger
+- [Kural 1316](../kurals/1316.md) — Feigned Anger
+- [Kural 1317](../kurals/1317.md) — Feigned Anger
+- [Kural 1318](../kurals/1318.md) — Feigned Anger
+- [Kural 1319](../kurals/1319.md) — Feigned Anger
+- [Kural 1320](../kurals/1320.md) — Feigned Anger
+- [Kural 1321](../kurals/1321.md) — The Pleasures of Temporary Variance
+- [Kural 1324](../kurals/1324.md) — The Pleasures of Temporary Variance
+- [Kural 1327](../kurals/1327.md) — The Pleasures of Temporary Variance
+- [Kural 1329](../kurals/1329.md) — The Pleasures of Temporary Variance

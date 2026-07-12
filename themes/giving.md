@@ -1,0 +1,98 @@
+---
+type: Theme
+title: "Giving"
+title_ta: "ஈகை"
+description: "Acts of generosity, charity, or sharing resources with others."
+---
+
+Acts of generosity, charity, or sharing resources with others.
+
+- [Kural 12](../kurals/0012.md) — The Blessing of Rain
+- [Kural 19](../kurals/0019.md) — The Blessing of Rain
+- [Kural 31](../kurals/0031.md) — Assertion of the Strength of Virtue
+- [Kural 41](../kurals/0041.md) — Domestic Life
+- [Kural 42](../kurals/0042.md) — Domestic Life
+- [Kural 43](../kurals/0043.md) — Domestic Life
+- [Kural 44](../kurals/0044.md) — Domestic Life
+- [Kural 72](../kurals/0072.md) — The Possession of Love
+- [Kural 81](../kurals/0081.md) — Hospitality
+- [Kural 82](../kurals/0082.md) — Hospitality
+- [Kural 83](../kurals/0083.md) — Hospitality
+- [Kural 84](../kurals/0084.md) — Hospitality
+- [Kural 85](../kurals/0085.md) — Hospitality
+- [Kural 86](../kurals/0086.md) — Hospitality
+- [Kural 92](../kurals/0092.md) — The Utterance of Pleasant Words
+- [Kural 94](../kurals/0094.md) — The Utterance of Pleasant Words
+- [Kural 97](../kurals/0097.md) — The Utterance of Pleasant Words
+- [Kural 101](../kurals/0101.md) — Gratitude
+- [Kural 102](../kurals/0102.md) — Gratitude
+- [Kural 103](../kurals/0103.md) — Gratitude
+- [Kural 104](../kurals/0104.md) — Gratitude
+- [Kural 105](../kurals/0105.md) — Gratitude
+- [Kural 166](../kurals/0166.md) — Not Envying
+- [Kural 211](../kurals/0211.md) — Duty to Society
+- [Kural 212](../kurals/0212.md) — Duty to Society
+- [Kural 213](../kurals/0213.md) — Duty to Society
+- [Kural 215](../kurals/0215.md) — Duty to Society
+- [Kural 216](../kurals/0216.md) — Duty to Society
+- [Kural 217](../kurals/0217.md) — Duty to Society
+- [Kural 218](../kurals/0218.md) — Duty to Society
+- [Kural 219](../kurals/0219.md) — Duty to Society
+- [Kural 220](../kurals/0220.md) — Duty to Society
+- [Kural 221](../kurals/0221.md) — Giving
+- [Kural 222](../kurals/0222.md) — Giving
+- [Kural 223](../kurals/0223.md) — Giving
+- [Kural 224](../kurals/0224.md) — Giving
+- [Kural 225](../kurals/0225.md) — Giving
+- [Kural 226](../kurals/0226.md) — Giving
+- [Kural 227](../kurals/0227.md) — Giving
+- [Kural 228](../kurals/0228.md) — Giving
+- [Kural 229](../kurals/0229.md) — Giving
+- [Kural 230](../kurals/0230.md) — Giving
+- [Kural 231](../kurals/0231.md) — Renown
+- [Kural 232](../kurals/0232.md) — Renown
+- [Kural 233](../kurals/0233.md) — Renown
+- [Kural 263](../kurals/0263.md) — Penance
+- [Kural 295](../kurals/0295.md) — Veracity
+- [Kural 322](../kurals/0322.md) — Not killing
+- [Kural 333](../kurals/0333.md) — Instability
+- [Kural 382](../kurals/0382.md) — The Greatness of a King
+- [Kural 387](../kurals/0387.md) — The Greatness of a King
+- [Kural 390](../kurals/0390.md) — The Greatness of a King
+- [Kural 399](../kurals/0399.md) — Learning
+- [Kural 437](../kurals/0437.md) — The Correction of Faults
+- [Kural 438](../kurals/0438.md) — The Correction of Faults
+- [Kural 524](../kurals/0524.md) — Cherishing Kinsmen
+- [Kural 525](../kurals/0525.md) — Cherishing Kinsmen
+- [Kural 526](../kurals/0526.md) — Cherishing Kinsmen
+- [Kural 527](../kurals/0527.md) — Cherishing Kinsmen
+- [Kural 598](../kurals/0598.md) — Energy
+- [Kural 613](../kurals/0613.md) — Manly Effort
+- [Kural 757](../kurals/0757.md) — Way of Accumulating Wealth
+- [Kural 842](../kurals/0842.md) — Ignorance
+- [Kural 953](../kurals/0953.md) — Nobility
+- [Kural 955](../kurals/0955.md) — Nobility
+- [Kural 994](../kurals/0994.md) — Courtesy
+- [Kural 1002](../kurals/1002.md) — Wealth without Benefaction
+- [Kural 1003](../kurals/1003.md) — Wealth without Benefaction
+- [Kural 1004](../kurals/1004.md) — Wealth without Benefaction
+- [Kural 1005](../kurals/1005.md) — Wealth without Benefaction
+- [Kural 1006](../kurals/1006.md) — Wealth without Benefaction
+- [Kural 1007](../kurals/1007.md) — Wealth without Benefaction
+- [Kural 1008](../kurals/1008.md) — Wealth without Benefaction
+- [Kural 1009](../kurals/1009.md) — Wealth without Benefaction
+- [Kural 1035](../kurals/1035.md) — Farming
+- [Kural 1051](../kurals/1051.md) — Mendicancy
+- [Kural 1053](../kurals/1053.md) — Mendicancy
+- [Kural 1054](../kurals/1054.md) — Mendicancy
+- [Kural 1055](../kurals/1055.md) — Mendicancy
+- [Kural 1056](../kurals/1056.md) — Mendicancy
+- [Kural 1057](../kurals/1057.md) — Mendicancy
+- [Kural 1058](../kurals/1058.md) — Mendicancy
+- [Kural 1059](../kurals/1059.md) — Mendicancy
+- [Kural 1061](../kurals/1061.md) — The Dread of Mendicancy
+- [Kural 1067](../kurals/1067.md) — The Dread of Mendicancy
+- [Kural 1070](../kurals/1070.md) — The Dread of Mendicancy
+- [Kural 1077](../kurals/1077.md) — Baseness
+- [Kural 1107](../kurals/1107.md) — Rejoicing in the Embrace
+- [Kural 1192](../kurals/1192.md) — The Solitary Anguish

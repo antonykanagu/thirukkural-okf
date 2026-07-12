@@ -1,0 +1,128 @@
+---
+type: Theme
+title: "Kingship"
+title_ta: "அரசு"
+description: "The duties, qualities, or conduct proper to rulers and governance."
+---
+
+The duties, qualities, or conduct proper to rulers and governance.
+
+- [Kural 111](../kurals/0111.md) — Impartiality
+- [Kural 381](../kurals/0381.md) — The Greatness of a King
+- [Kural 382](../kurals/0382.md) — The Greatness of a King
+- [Kural 383](../kurals/0383.md) — The Greatness of a King
+- [Kural 384](../kurals/0384.md) — The Greatness of a King
+- [Kural 385](../kurals/0385.md) — The Greatness of a King
+- [Kural 386](../kurals/0386.md) — The Greatness of a King
+- [Kural 387](../kurals/0387.md) — The Greatness of a King
+- [Kural 388](../kurals/0388.md) — The Greatness of a King
+- [Kural 389](../kurals/0389.md) — The Greatness of a King
+- [Kural 390](../kurals/0390.md) — The Greatness of a King
+- [Kural 432](../kurals/0432.md) — The Correction of Faults
+- [Kural 436](../kurals/0436.md) — The Correction of Faults
+- [Kural 445](../kurals/0445.md) — Seeking the Aid of Great Men
+- [Kural 448](../kurals/0448.md) — Seeking the Aid of Great Men
+- [Kural 471](../kurals/0471.md) — The Knowledge of Power
+- [Kural 481](../kurals/0481.md) — Knowing the fitting Time
+- [Kural 492](../kurals/0492.md) — Knowing the Place
+- [Kural 494](../kurals/0494.md) — Knowing the Place
+- [Kural 495](../kurals/0495.md) — Knowing the Place
+- [Kural 498](../kurals/0498.md) — Knowing the Place
+- [Kural 499](../kurals/0499.md) — Knowing the Place
+- [Kural 511](../kurals/0511.md) — Selection and Employment
+- [Kural 519](../kurals/0519.md) — Selection and Employment
+- [Kural 520](../kurals/0520.md) — Selection and Employment
+- [Kural 528](../kurals/0528.md) — Cherishing Kinsmen
+- [Kural 530](../kurals/0530.md) — Cherishing Kinsmen
+- [Kural 541](../kurals/0541.md) — The Right Sceptre
+- [Kural 542](../kurals/0542.md) — The Right Sceptre
+- [Kural 543](../kurals/0543.md) — The Right Sceptre
+- [Kural 544](../kurals/0544.md) — The Right Sceptre
+- [Kural 545](../kurals/0545.md) — The Right Sceptre
+- [Kural 546](../kurals/0546.md) — The Right Sceptre
+- [Kural 547](../kurals/0547.md) — The Right Sceptre
+- [Kural 548](../kurals/0548.md) — The Right Sceptre
+- [Kural 549](../kurals/0549.md) — The Right Sceptre
+- [Kural 550](../kurals/0550.md) — The Right Sceptre
+- [Kural 551](../kurals/0551.md) — The Cruel Sceptre
+- [Kural 552](../kurals/0552.md) — The Cruel Sceptre
+- [Kural 553](../kurals/0553.md) — The Cruel Sceptre
+- [Kural 554](../kurals/0554.md) — The Cruel Sceptre
+- [Kural 555](../kurals/0555.md) — The Cruel Sceptre
+- [Kural 556](../kurals/0556.md) — The Cruel Sceptre
+- [Kural 557](../kurals/0557.md) — The Cruel Sceptre
+- [Kural 558](../kurals/0558.md) — The Cruel Sceptre
+- [Kural 559](../kurals/0559.md) — The Cruel Sceptre
+- [Kural 560](../kurals/0560.md) — The Cruel Sceptre
+- [Kural 561](../kurals/0561.md) — Absence of Terrorism
+- [Kural 562](../kurals/0562.md) — Absence of Terrorism
+- [Kural 563](../kurals/0563.md) — Absence of Terrorism
+- [Kural 564](../kurals/0564.md) — Absence of Terrorism
+- [Kural 567](../kurals/0567.md) — Absence of Terrorism
+- [Kural 568](../kurals/0568.md) — Absence of Terrorism
+- [Kural 569](../kurals/0569.md) — Absence of Terrorism
+- [Kural 570](../kurals/0570.md) — Absence of Terrorism
+- [Kural 581](../kurals/0581.md) — Detectives
+- [Kural 582](../kurals/0582.md) — Detectives
+- [Kural 583](../kurals/0583.md) — Detectives
+- [Kural 584](../kurals/0584.md) — Detectives
+- [Kural 587](../kurals/0587.md) — Detectives
+- [Kural 590](../kurals/0590.md) — Detectives
+- [Kural 610](../kurals/0610.md) — Unsluggishness
+- [Kural 632](../kurals/0632.md) — The Office of Minister of state
+- [Kural 638](../kurals/0638.md) — The Office of Minister of state
+- [Kural 639](../kurals/0639.md) — The Office of Minister of state
+- [Kural 665](../kurals/0665.md) — Power in Action
+- [Kural 680](../kurals/0680.md) — Modes of Action
+- [Kural 681](../kurals/0681.md) — The Envoy
+- [Kural 682](../kurals/0682.md) — The Envoy
+- [Kural 683](../kurals/0683.md) — The Envoy
+- [Kural 689](../kurals/0689.md) — The Envoy
+- [Kural 690](../kurals/0690.md) — The Envoy
+- [Kural 691](../kurals/0691.md) — Conduct in the Presence of the King
+- [Kural 692](../kurals/0692.md) — Conduct in the Presence of the King
+- [Kural 693](../kurals/0693.md) — Conduct in the Presence of the King
+- [Kural 694](../kurals/0694.md) — Conduct in the Presence of the King
+- [Kural 695](../kurals/0695.md) — Conduct in the Presence of the King
+- [Kural 697](../kurals/0697.md) — Conduct in the Presence of the King
+- [Kural 698](../kurals/0698.md) — Conduct in the Presence of the King
+- [Kural 699](../kurals/0699.md) — Conduct in the Presence of the King
+- [Kural 700](../kurals/0700.md) — Conduct in the Presence of the King
+- [Kural 703](../kurals/0703.md) — The Knowledge of Indications
+- [Kural 731](../kurals/0731.md) — The Land
+- [Kural 732](../kurals/0732.md) — The Land
+- [Kural 733](../kurals/0733.md) — The Land
+- [Kural 734](../kurals/0734.md) — The Land
+- [Kural 735](../kurals/0735.md) — The Land
+- [Kural 736](../kurals/0736.md) — The Land
+- [Kural 737](../kurals/0737.md) — The Land
+- [Kural 738](../kurals/0738.md) — The Land
+- [Kural 739](../kurals/0739.md) — The Land
+- [Kural 740](../kurals/0740.md) — The Land
+- [Kural 741](../kurals/0741.md) — The Fortification
+- [Kural 742](../kurals/0742.md) — The Fortification
+- [Kural 743](../kurals/0743.md) — The Fortification
+- [Kural 744](../kurals/0744.md) — The Fortification
+- [Kural 745](../kurals/0745.md) — The Fortification
+- [Kural 746](../kurals/0746.md) — The Fortification
+- [Kural 747](../kurals/0747.md) — The Fortification
+- [Kural 748](../kurals/0748.md) — The Fortification
+- [Kural 749](../kurals/0749.md) — The Fortification
+- [Kural 750](../kurals/0750.md) — The Fortification
+- [Kural 756](../kurals/0756.md) — Way of Accumulating Wealth
+- [Kural 761](../kurals/0761.md) — The Excellence of an Army
+- [Kural 762](../kurals/0762.md) — The Excellence of an Army
+- [Kural 764](../kurals/0764.md) — The Excellence of an Army
+- [Kural 765](../kurals/0765.md) — The Excellence of an Army
+- [Kural 766](../kurals/0766.md) — The Excellence of an Army
+- [Kural 767](../kurals/0767.md) — The Excellence of an Army
+- [Kural 768](../kurals/0768.md) — The Excellence of an Army
+- [Kural 769](../kurals/0769.md) — The Excellence of an Army
+- [Kural 770](../kurals/0770.md) — The Excellence of an Army
+- [Kural 778](../kurals/0778.md) — Military Spirit
+- [Kural 780](../kurals/0780.md) — Military Spirit
+- [Kural 862](../kurals/0862.md) — The Might of Hatred
+- [Kural 895](../kurals/0895.md) — Not Offending the Great
+- [Kural 899](../kurals/0899.md) — Not Offending the Great
+- [Kural 933](../kurals/0933.md) — Gambling
+- [Kural 1268](../kurals/1268.md) — Mutual Desire

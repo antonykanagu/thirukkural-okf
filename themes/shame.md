@@ -1,0 +1,131 @@
+---
+type: Theme
+title: "Shame"
+title_ta: "நாணம்"
+description: "The capacity to feel embarrassment or disgrace; moral sensitivity to wrongdoing."
+---
+
+The capacity to feel embarrassment or disgrace; moral sensitivity to wrongdoing.
+
+- [Kural 40](../kurals/0040.md) — Assertion of the Strength of Virtue
+- [Kural 49](../kurals/0049.md) — Domestic Life
+- [Kural 59](../kurals/0059.md) — The Worth of a Wife
+- [Kural 116](../kurals/0116.md) — Impartiality
+- [Kural 133](../kurals/0133.md) — The Possession of Decorum
+- [Kural 136](../kurals/0136.md) — The Possession of Decorum
+- [Kural 139](../kurals/0139.md) — The Possession of Decorum
+- [Kural 142](../kurals/0142.md) — Not coveting another"s Wife
+- [Kural 144](../kurals/0144.md) — Not coveting another"s Wife
+- [Kural 145](../kurals/0145.md) — Not coveting another"s Wife
+- [Kural 146](../kurals/0146.md) — Not coveting another"s Wife
+- [Kural 147](../kurals/0147.md) — Not coveting another"s Wife
+- [Kural 149](../kurals/0149.md) — Not coveting another"s Wife
+- [Kural 150](../kurals/0150.md) — Not coveting another"s Wife
+- [Kural 172](../kurals/0172.md) — Not Coveting
+- [Kural 186](../kurals/0186.md) — Not Backbiting
+- [Kural 189](../kurals/0189.md) — Not Backbiting
+- [Kural 190](../kurals/0190.md) — Not Backbiting
+- [Kural 201](../kurals/0201.md) — Dread of Evil Deeds
+- [Kural 204](../kurals/0204.md) — Dread of Evil Deeds
+- [Kural 205](../kurals/0205.md) — Dread of Evil Deeds
+- [Kural 208](../kurals/0208.md) — Dread of Evil Deeds
+- [Kural 209](../kurals/0209.md) — Dread of Evil Deeds
+- [Kural 229](../kurals/0229.md) — Giving
+- [Kural 236](../kurals/0236.md) — Renown
+- [Kural 237](../kurals/0237.md) — Renown
+- [Kural 238](../kurals/0238.md) — Renown
+- [Kural 240](../kurals/0240.md) — Renown
+- [Kural 271](../kurals/0271.md) — Imposture
+- [Kural 272](../kurals/0272.md) — Imposture
+- [Kural 278](../kurals/0278.md) — Imposture
+- [Kural 280](../kurals/0280.md) — Imposture
+- [Kural 281](../kurals/0281.md) — The Absence of Fraud
+- [Kural 282](../kurals/0282.md) — The Absence of Fraud
+- [Kural 293](../kurals/0293.md) — Veracity
+- [Kural 314](../kurals/0314.md) — Not doing Evil
+- [Kural 329](../kurals/0329.md) — Not killing
+- [Kural 393](../kurals/0393.md) — Learning
+- [Kural 402](../kurals/0402.md) — Ignorance
+- [Kural 405](../kurals/0405.md) — Ignorance
+- [Kural 433](../kurals/0433.md) — The Correction of Faults
+- [Kural 464](../kurals/0464.md) — Acting after due Consideration
+- [Kural 470](../kurals/0470.md) — Acting after due Consideration
+- [Kural 502](../kurals/0502.md) — Selection and Confidence
+- [Kural 506](../kurals/0506.md) — Selection and Confidence
+- [Kural 607](../kurals/0607.md) — Unsluggishness
+- [Kural 612](../kurals/0612.md) — Manly Effort
+- [Kural 618](../kurals/0618.md) — Manly Effort
+- [Kural 652](../kurals/0652.md) — Purity in Action
+- [Kural 653](../kurals/0653.md) — Purity in Action
+- [Kural 655](../kurals/0655.md) — Purity in Action
+- [Kural 656](../kurals/0656.md) — Purity in Action
+- [Kural 658](../kurals/0658.md) — Purity in Action
+- [Kural 699](../kurals/0699.md) — Conduct in the Presence of the King
+- [Kural 716](../kurals/0716.md) — The Knowledge of the Council Chamber
+- [Kural 775](../kurals/0775.md) — Military Spirit
+- [Kural 833](../kurals/0833.md) — Folly
+- [Kural 846](../kurals/0846.md) — Ignorance
+- [Kural 880](../kurals/0880.md) — Knowing the Quality of Hate
+- [Kural 902](../kurals/0902.md) — Being led by Women
+- [Kural 903](../kurals/0903.md) — Being led by Women
+- [Kural 907](../kurals/0907.md) — Being led by Women
+- [Kural 916](../kurals/0916.md) — Wanton Women
+- [Kural 922](../kurals/0922.md) — Not Drinking Palm-Wine
+- [Kural 923](../kurals/0923.md) — Not Drinking Palm-Wine
+- [Kural 924](../kurals/0924.md) — Not Drinking Palm-Wine
+- [Kural 927](../kurals/0927.md) — Not Drinking Palm-Wine
+- [Kural 928](../kurals/0928.md) — Not Drinking Palm-Wine
+- [Kural 951](../kurals/0951.md) — Nobility
+- [Kural 954](../kurals/0954.md) — Nobility
+- [Kural 960](../kurals/0960.md) — Nobility
+- [Kural 961](../kurals/0961.md) — Honour
+- [Kural 962](../kurals/0962.md) — Honour
+- [Kural 964](../kurals/0964.md) — Honour
+- [Kural 965](../kurals/0965.md) — Honour
+- [Kural 966](../kurals/0966.md) — Honour
+- [Kural 967](../kurals/0967.md) — Honour
+- [Kural 968](../kurals/0968.md) — Honour
+- [Kural 969](../kurals/0969.md) — Honour
+- [Kural 970](../kurals/0970.md) — Honour
+- [Kural 1011](../kurals/1011.md) — Shame
+- [Kural 1012](../kurals/1012.md) — Shame
+- [Kural 1013](../kurals/1013.md) — Shame
+- [Kural 1014](../kurals/1014.md) — Shame
+- [Kural 1015](../kurals/1015.md) — Shame
+- [Kural 1016](../kurals/1016.md) — Shame
+- [Kural 1017](../kurals/1017.md) — Shame
+- [Kural 1018](../kurals/1018.md) — Shame
+- [Kural 1019](../kurals/1019.md) — Shame
+- [Kural 1020](../kurals/1020.md) — Shame
+- [Kural 1051](../kurals/1051.md) — Mendicancy
+- [Kural 1062](../kurals/1062.md) — The Dread of Mendicancy
+- [Kural 1063](../kurals/1063.md) — The Dread of Mendicancy
+- [Kural 1066](../kurals/1066.md) — The Dread of Mendicancy
+- [Kural 1067](../kurals/1067.md) — The Dread of Mendicancy
+- [Kural 1069](../kurals/1069.md) — The Dread of Mendicancy
+- [Kural 1070](../kurals/1070.md) — The Dread of Mendicancy
+- [Kural 1072](../kurals/1072.md) — Baseness
+- [Kural 1075](../kurals/1075.md) — Baseness
+- [Kural 1080](../kurals/1080.md) — Baseness
+- [Kural 1131](../kurals/1131.md) — The Abandonment of Reserve
+- [Kural 1132](../kurals/1132.md) — The Abandonment of Reserve
+- [Kural 1133](../kurals/1133.md) — The Abandonment of Reserve
+- [Kural 1134](../kurals/1134.md) — The Abandonment of Reserve
+- [Kural 1135](../kurals/1135.md) — The Abandonment of Reserve
+- [Kural 1136](../kurals/1136.md) — The Abandonment of Reserve
+- [Kural 1138](../kurals/1138.md) — The Abandonment of Reserve
+- [Kural 1139](../kurals/1139.md) — The Abandonment of Reserve
+- [Kural 1147](../kurals/1147.md) — The Announcement of the Rumour
+- [Kural 1149](../kurals/1149.md) — The Announcement of the Rumour
+- [Kural 1162](../kurals/1162.md) — Complainings
+- [Kural 1163](../kurals/1163.md) — Complainings
+- [Kural 1183](../kurals/1183.md) — The Pallid Hue
+- [Kural 1190](../kurals/1190.md) — The Pallid Hue
+- [Kural 1205](../kurals/1205.md) — Sad Memories
+- [Kural 1231](../kurals/1231.md) — Wasting Away
+- [Kural 1236](../kurals/1236.md) — Wasting Away
+- [Kural 1237](../kurals/1237.md) — Wasting Away
+- [Kural 1247](../kurals/1247.md) — Soliloquy
+- [Kural 1254](../kurals/1254.md) — Reserve Overcome
+- [Kural 1257](../kurals/1257.md) — Reserve Overcome
+- [Kural 1297](../kurals/1297.md) — Expostulation with Oneself

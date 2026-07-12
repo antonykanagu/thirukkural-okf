@@ -1,0 +1,255 @@
+---
+type: Theme
+title: "Self-Restraint"
+title_ta: "அடக்கம்"
+description: "Control over impulses, desires, speech, or behavior; moderation and discipline."
+---
+
+Control over impulses, desires, speech, or behavior; moderation and discipline.
+
+- [Kural 6](../kurals/0006.md) — The Praise of God
+- [Kural 21](../kurals/0021.md) — The Greatness of Ascetics
+- [Kural 24](../kurals/0024.md) — The Greatness of Ascetics
+- [Kural 25](../kurals/0025.md) — The Greatness of Ascetics
+- [Kural 29](../kurals/0029.md) — The Greatness of Ascetics
+- [Kural 33](../kurals/0033.md) — Assertion of the Strength of Virtue
+- [Kural 34](../kurals/0034.md) — Assertion of the Strength of Virtue
+- [Kural 35](../kurals/0035.md) — Assertion of the Strength of Virtue
+- [Kural 44](../kurals/0044.md) — Domestic Life
+- [Kural 45](../kurals/0045.md) — Domestic Life
+- [Kural 46](../kurals/0046.md) — Domestic Life
+- [Kural 48](../kurals/0048.md) — Domestic Life
+- [Kural 49](../kurals/0049.md) — Domestic Life
+- [Kural 54](../kurals/0054.md) — The Worth of a Wife
+- [Kural 55](../kurals/0055.md) — The Worth of a Wife
+- [Kural 56](../kurals/0056.md) — The Worth of a Wife
+- [Kural 57](../kurals/0057.md) — The Worth of a Wife
+- [Kural 95](../kurals/0095.md) — The Utterance of Pleasant Words
+- [Kural 96](../kurals/0096.md) — The Utterance of Pleasant Words
+- [Kural 99](../kurals/0099.md) — The Utterance of Pleasant Words
+- [Kural 113](../kurals/0113.md) — Impartiality
+- [Kural 118](../kurals/0118.md) — Impartiality
+- [Kural 121](../kurals/0121.md) — The Possession of Self-restraint
+- [Kural 122](../kurals/0122.md) — The Possession of Self-restraint
+- [Kural 123](../kurals/0123.md) — The Possession of Self-restraint
+- [Kural 124](../kurals/0124.md) — The Possession of Self-restraint
+- [Kural 125](../kurals/0125.md) — The Possession of Self-restraint
+- [Kural 126](../kurals/0126.md) — The Possession of Self-restraint
+- [Kural 127](../kurals/0127.md) — The Possession of Self-restraint
+- [Kural 128](../kurals/0128.md) — The Possession of Self-restraint
+- [Kural 129](../kurals/0129.md) — The Possession of Self-restraint
+- [Kural 130](../kurals/0130.md) — The Possession of Self-restraint
+- [Kural 131](../kurals/0131.md) — The Possession of Decorum
+- [Kural 132](../kurals/0132.md) — The Possession of Decorum
+- [Kural 134](../kurals/0134.md) — The Possession of Decorum
+- [Kural 135](../kurals/0135.md) — The Possession of Decorum
+- [Kural 136](../kurals/0136.md) — The Possession of Decorum
+- [Kural 137](../kurals/0137.md) — The Possession of Decorum
+- [Kural 138](../kurals/0138.md) — The Possession of Decorum
+- [Kural 139](../kurals/0139.md) — The Possession of Decorum
+- [Kural 144](../kurals/0144.md) — Not coveting another"s Wife
+- [Kural 145](../kurals/0145.md) — Not coveting another"s Wife
+- [Kural 146](../kurals/0146.md) — Not coveting another"s Wife
+- [Kural 147](../kurals/0147.md) — Not coveting another"s Wife
+- [Kural 148](../kurals/0148.md) — Not coveting another"s Wife
+- [Kural 149](../kurals/0149.md) — Not coveting another"s Wife
+- [Kural 150](../kurals/0150.md) — Not coveting another"s Wife
+- [Kural 151](../kurals/0151.md) — The Possession of Patience, Forbearance
+- [Kural 152](../kurals/0152.md) — The Possession of Patience, Forbearance
+- [Kural 154](../kurals/0154.md) — The Possession of Patience, Forbearance
+- [Kural 155](../kurals/0155.md) — The Possession of Patience, Forbearance
+- [Kural 157](../kurals/0157.md) — The Possession of Patience, Forbearance
+- [Kural 158](../kurals/0158.md) — The Possession of Patience, Forbearance
+- [Kural 159](../kurals/0159.md) — The Possession of Patience, Forbearance
+- [Kural 160](../kurals/0160.md) — The Possession of Patience, Forbearance
+- [Kural 161](../kurals/0161.md) — Not Envying
+- [Kural 162](../kurals/0162.md) — Not Envying
+- [Kural 164](../kurals/0164.md) — Not Envying
+- [Kural 171](../kurals/0171.md) — Not Coveting
+- [Kural 172](../kurals/0172.md) — Not Coveting
+- [Kural 173](../kurals/0173.md) — Not Coveting
+- [Kural 174](../kurals/0174.md) — Not Coveting
+- [Kural 175](../kurals/0175.md) — Not Coveting
+- [Kural 176](../kurals/0176.md) — Not Coveting
+- [Kural 177](../kurals/0177.md) — Not Coveting
+- [Kural 178](../kurals/0178.md) — Not Coveting
+- [Kural 179](../kurals/0179.md) — Not Coveting
+- [Kural 180](../kurals/0180.md) — Not Coveting
+- [Kural 181](../kurals/0181.md) — Not Backbiting
+- [Kural 190](../kurals/0190.md) — Not Backbiting
+- [Kural 197](../kurals/0197.md) — Against Vain Speaking
+- [Kural 199](../kurals/0199.md) — Against Vain Speaking
+- [Kural 200](../kurals/0200.md) — Against Vain Speaking
+- [Kural 202](../kurals/0202.md) — Dread of Evil Deeds
+- [Kural 206](../kurals/0206.md) — Dread of Evil Deeds
+- [Kural 209](../kurals/0209.md) — Dread of Evil Deeds
+- [Kural 210](../kurals/0210.md) — Dread of Evil Deeds
+- [Kural 220](../kurals/0220.md) — Duty to Society
+- [Kural 222](../kurals/0222.md) — Giving
+- [Kural 250](../kurals/0250.md) — Compassion
+- [Kural 251](../kurals/0251.md) — Abstinence from Flesh
+- [Kural 252](../kurals/0252.md) — Abstinence from Flesh
+- [Kural 253](../kurals/0253.md) — Abstinence from Flesh
+- [Kural 254](../kurals/0254.md) — Abstinence from Flesh
+- [Kural 255](../kurals/0255.md) — Abstinence from Flesh
+- [Kural 256](../kurals/0256.md) — Abstinence from Flesh
+- [Kural 257](../kurals/0257.md) — Abstinence from Flesh
+- [Kural 258](../kurals/0258.md) — Abstinence from Flesh
+- [Kural 259](../kurals/0259.md) — Abstinence from Flesh
+- [Kural 260](../kurals/0260.md) — Abstinence from Flesh
+- [Kural 266](../kurals/0266.md) — Penance
+- [Kural 267](../kurals/0267.md) — Penance
+- [Kural 268](../kurals/0268.md) — Penance
+- [Kural 269](../kurals/0269.md) — Penance
+- [Kural 273](../kurals/0273.md) — Imposture
+- [Kural 281](../kurals/0281.md) — The Absence of Fraud
+- [Kural 282](../kurals/0282.md) — The Absence of Fraud
+- [Kural 286](../kurals/0286.md) — The Absence of Fraud
+- [Kural 287](../kurals/0287.md) — The Absence of Fraud
+- [Kural 293](../kurals/0293.md) — Veracity
+- [Kural 297](../kurals/0297.md) — Veracity
+- [Kural 298](../kurals/0298.md) — Veracity
+- [Kural 301](../kurals/0301.md) — Restraining Anger
+- [Kural 302](../kurals/0302.md) — Restraining Anger
+- [Kural 303](../kurals/0303.md) — Restraining Anger
+- [Kural 304](../kurals/0304.md) — Restraining Anger
+- [Kural 305](../kurals/0305.md) — Restraining Anger
+- [Kural 307](../kurals/0307.md) — Restraining Anger
+- [Kural 308](../kurals/0308.md) — Restraining Anger
+- [Kural 309](../kurals/0309.md) — Restraining Anger
+- [Kural 310](../kurals/0310.md) — Restraining Anger
+- [Kural 312](../kurals/0312.md) — Not doing Evil
+- [Kural 313](../kurals/0313.md) — Not doing Evil
+- [Kural 316](../kurals/0316.md) — Not doing Evil
+- [Kural 317](../kurals/0317.md) — Not doing Evil
+- [Kural 318](../kurals/0318.md) — Not doing Evil
+- [Kural 319](../kurals/0319.md) — Not doing Evil
+- [Kural 320](../kurals/0320.md) — Not doing Evil
+- [Kural 323](../kurals/0323.md) — Not killing
+- [Kural 324](../kurals/0324.md) — Not killing
+- [Kural 327](../kurals/0327.md) — Not killing
+- [Kural 328](../kurals/0328.md) — Not killing
+- [Kural 341](../kurals/0341.md) — Renunciation
+- [Kural 343](../kurals/0343.md) — Renunciation
+- [Kural 344](../kurals/0344.md) — Renunciation
+- [Kural 350](../kurals/0350.md) — Renunciation
+- [Kural 360](../kurals/0360.md) — Truth-Conciousness
+- [Kural 361](../kurals/0361.md) — Curbing of Desire
+- [Kural 363](../kurals/0363.md) — Curbing of Desire
+- [Kural 364](../kurals/0364.md) — Curbing of Desire
+- [Kural 365](../kurals/0365.md) — Curbing of Desire
+- [Kural 366](../kurals/0366.md) — Curbing of Desire
+- [Kural 367](../kurals/0367.md) — Curbing of Desire
+- [Kural 368](../kurals/0368.md) — Curbing of Desire
+- [Kural 369](../kurals/0369.md) — Curbing of Desire
+- [Kural 370](../kurals/0370.md) — Curbing of Desire
+- [Kural 384](../kurals/0384.md) — The Greatness of a King
+- [Kural 391](../kurals/0391.md) — Learning
+- [Kural 403](../kurals/0403.md) — Ignorance
+- [Kural 419](../kurals/0419.md) — Hearing
+- [Kural 422](../kurals/0422.md) — The Possession of Knowledge
+- [Kural 425](../kurals/0425.md) — The Possession of Knowledge
+- [Kural 431](../kurals/0431.md) — The Correction of Faults
+- [Kural 433](../kurals/0433.md) — The Correction of Faults
+- [Kural 434](../kurals/0434.md) — The Correction of Faults
+- [Kural 435](../kurals/0435.md) — The Correction of Faults
+- [Kural 436](../kurals/0436.md) — The Correction of Faults
+- [Kural 439](../kurals/0439.md) — The Correction of Faults
+- [Kural 474](../kurals/0474.md) — The Knowledge of Power
+- [Kural 477](../kurals/0477.md) — The Knowledge of Power
+- [Kural 478](../kurals/0478.md) — The Knowledge of Power
+- [Kural 479](../kurals/0479.md) — The Knowledge of Power
+- [Kural 480](../kurals/0480.md) — The Knowledge of Power
+- [Kural 486](../kurals/0486.md) — Knowing the fitting Time
+- [Kural 487](../kurals/0487.md) — Knowing the fitting Time
+- [Kural 531](../kurals/0531.md) — Unforgetfulness
+- [Kural 536](../kurals/0536.md) — Unforgetfulness
+- [Kural 562](../kurals/0562.md) — Absence of Terrorism
+- [Kural 580](../kurals/0580.md) — Benignity
+- [Kural 628](../kurals/0628.md) — Hopefulness in Trouble
+- [Kural 629](../kurals/0629.md) — Hopefulness in Trouble
+- [Kural 642](../kurals/0642.md) — Power of Speech
+- [Kural 653](../kurals/0653.md) — Purity in Action
+- [Kural 654](../kurals/0654.md) — Purity in Action
+- [Kural 655](../kurals/0655.md) — Purity in Action
+- [Kural 656](../kurals/0656.md) — Purity in Action
+- [Kural 658](../kurals/0658.md) — Purity in Action
+- [Kural 692](../kurals/0692.md) — Conduct in the Presence of the King
+- [Kural 694](../kurals/0694.md) — Conduct in the Presence of the King
+- [Kural 715](../kurals/0715.md) — The Knowledge of the Council Chamber
+- [Kural 832](../kurals/0832.md) — Folly
+- [Kural 834](../kurals/0834.md) — Folly
+- [Kural 852](../kurals/0852.md) — Hostility
+- [Kural 855](../kurals/0855.md) — Hostility
+- [Kural 864](../kurals/0864.md) — The Might of Hatred
+- [Kural 908](../kurals/0908.md) — Being led by Women
+- [Kural 910](../kurals/0910.md) — Being led by Women
+- [Kural 914](../kurals/0914.md) — Wanton Women
+- [Kural 915](../kurals/0915.md) — Wanton Women
+- [Kural 916](../kurals/0916.md) — Wanton Women
+- [Kural 917](../kurals/0917.md) — Wanton Women
+- [Kural 920](../kurals/0920.md) — Wanton Women
+- [Kural 921](../kurals/0921.md) — Not Drinking Palm-Wine
+- [Kural 922](../kurals/0922.md) — Not Drinking Palm-Wine
+- [Kural 923](../kurals/0923.md) — Not Drinking Palm-Wine
+- [Kural 924](../kurals/0924.md) — Not Drinking Palm-Wine
+- [Kural 925](../kurals/0925.md) — Not Drinking Palm-Wine
+- [Kural 926](../kurals/0926.md) — Not Drinking Palm-Wine
+- [Kural 927](../kurals/0927.md) — Not Drinking Palm-Wine
+- [Kural 928](../kurals/0928.md) — Not Drinking Palm-Wine
+- [Kural 929](../kurals/0929.md) — Not Drinking Palm-Wine
+- [Kural 930](../kurals/0930.md) — Not Drinking Palm-Wine
+- [Kural 931](../kurals/0931.md) — Gambling
+- [Kural 932](../kurals/0932.md) — Gambling
+- [Kural 933](../kurals/0933.md) — Gambling
+- [Kural 935](../kurals/0935.md) — Gambling
+- [Kural 937](../kurals/0937.md) — Gambling
+- [Kural 939](../kurals/0939.md) — Gambling
+- [Kural 940](../kurals/0940.md) — Gambling
+- [Kural 942](../kurals/0942.md) — Medicine
+- [Kural 943](../kurals/0943.md) — Medicine
+- [Kural 944](../kurals/0944.md) — Medicine
+- [Kural 945](../kurals/0945.md) — Medicine
+- [Kural 946](../kurals/0946.md) — Medicine
+- [Kural 947](../kurals/0947.md) — Medicine
+- [Kural 952](../kurals/0952.md) — Nobility
+- [Kural 960](../kurals/0960.md) — Nobility
+- [Kural 961](../kurals/0961.md) — Honour
+- [Kural 967](../kurals/0967.md) — Honour
+- [Kural 974](../kurals/0974.md) — Greatness
+- [Kural 984](../kurals/0984.md) — Perfectness
+- [Kural 985](../kurals/0985.md) — Perfectness
+- [Kural 986](../kurals/0986.md) — Perfectness
+- [Kural 989](../kurals/0989.md) — Perfectness
+- [Kural 991](../kurals/0991.md) — Courtesy
+- [Kural 995](../kurals/0995.md) — Courtesy
+- [Kural 998](../kurals/0998.md) — Courtesy
+- [Kural 1016](../kurals/1016.md) — Shame
+- [Kural 1017](../kurals/1017.md) — Shame
+- [Kural 1060](../kurals/1060.md) — Mendicancy
+- [Kural 1061](../kurals/1061.md) — The Dread of Mendicancy
+- [Kural 1064](../kurals/1064.md) — The Dread of Mendicancy
+- [Kural 1065](../kurals/1065.md) — The Dread of Mendicancy
+- [Kural 1073](../kurals/1073.md) — Baseness
+- [Kural 1134](../kurals/1134.md) — The Abandonment of Reserve
+- [Kural 1137](../kurals/1137.md) — The Abandonment of Reserve
+- [Kural 1138](../kurals/1138.md) — The Abandonment of Reserve
+- [Kural 1247](../kurals/1247.md) — Soliloquy
+- [Kural 1251](../kurals/1251.md) — Reserve Overcome
+- [Kural 1252](../kurals/1252.md) — Reserve Overcome
+- [Kural 1253](../kurals/1253.md) — Reserve Overcome
+- [Kural 1254](../kurals/1254.md) — Reserve Overcome
+- [Kural 1255](../kurals/1255.md) — Reserve Overcome
+- [Kural 1257](../kurals/1257.md) — Reserve Overcome
+- [Kural 1259](../kurals/1259.md) — Reserve Overcome
+- [Kural 1260](../kurals/1260.md) — Reserve Overcome
+- [Kural 1282](../kurals/1282.md) — Desire for Reunion
+- [Kural 1284](../kurals/1284.md) — Desire for Reunion
+- [Kural 1291](../kurals/1291.md) — Expostulation with Oneself
+- [Kural 1292](../kurals/1292.md) — Expostulation with Oneself
+- [Kural 1294](../kurals/1294.md) — Expostulation with Oneself
+- [Kural 1296](../kurals/1296.md) — Expostulation with Oneself
+- [Kural 1298](../kurals/1298.md) — Expostulation with Oneself
+- [Kural 1299](../kurals/1299.md) — Expostulation with Oneself
+- [Kural 1300](../kurals/1300.md) — Expostulation with Oneself
+- [Kural 1302](../kurals/1302.md) — Pouting

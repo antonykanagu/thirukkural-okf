@@ -1,0 +1,76 @@
+---
+type: Theme
+title: "Patience"
+title_ta: "பொறை"
+description: "Forbearance, endurance, or tolerance in the face of provocation or hardship."
+---
+
+Forbearance, endurance, or tolerance in the face of provocation or hardship.
+
+- [Kural 108](../kurals/0108.md) — Gratitude
+- [Kural 109](../kurals/0109.md) — Gratitude
+- [Kural 115](../kurals/0115.md) — Impartiality
+- [Kural 151](../kurals/0151.md) — The Possession of Patience, Forbearance
+- [Kural 152](../kurals/0152.md) — The Possession of Patience, Forbearance
+- [Kural 153](../kurals/0153.md) — The Possession of Patience, Forbearance
+- [Kural 154](../kurals/0154.md) — The Possession of Patience, Forbearance
+- [Kural 155](../kurals/0155.md) — The Possession of Patience, Forbearance
+- [Kural 156](../kurals/0156.md) — The Possession of Patience, Forbearance
+- [Kural 157](../kurals/0157.md) — The Possession of Patience, Forbearance
+- [Kural 158](../kurals/0158.md) — The Possession of Patience, Forbearance
+- [Kural 159](../kurals/0159.md) — The Possession of Patience, Forbearance
+- [Kural 160](../kurals/0160.md) — The Possession of Patience, Forbearance
+- [Kural 261](../kurals/0261.md) — Penance
+- [Kural 267](../kurals/0267.md) — Penance
+- [Kural 308](../kurals/0308.md) — Restraining Anger
+- [Kural 312](../kurals/0312.md) — Not doing Evil
+- [Kural 313](../kurals/0313.md) — Not doing Evil
+- [Kural 389](../kurals/0389.md) — The Greatness of a King
+- [Kural 485](../kurals/0485.md) — Knowing the fitting Time
+- [Kural 488](../kurals/0488.md) — Knowing the fitting Time
+- [Kural 490](../kurals/0490.md) — Knowing the fitting Time
+- [Kural 529](../kurals/0529.md) — Cherishing Kinsmen
+- [Kural 579](../kurals/0579.md) — Benignity
+- [Kural 580](../kurals/0580.md) — Benignity
+- [Kural 593](../kurals/0593.md) — Energy
+- [Kural 596](../kurals/0596.md) — Energy
+- [Kural 597](../kurals/0597.md) — Energy
+- [Kural 611](../kurals/0611.md) — Manly Effort
+- [Kural 619](../kurals/0619.md) — Manly Effort
+- [Kural 621](../kurals/0621.md) — Hopefulness in Trouble
+- [Kural 622](../kurals/0622.md) — Hopefulness in Trouble
+- [Kural 623](../kurals/0623.md) — Hopefulness in Trouble
+- [Kural 624](../kurals/0624.md) — Hopefulness in Trouble
+- [Kural 625](../kurals/0625.md) — Hopefulness in Trouble
+- [Kural 627](../kurals/0627.md) — Hopefulness in Trouble
+- [Kural 628](../kurals/0628.md) — Hopefulness in Trouble
+- [Kural 629](../kurals/0629.md) — Hopefulness in Trouble
+- [Kural 630](../kurals/0630.md) — Hopefulness in Trouble
+- [Kural 654](../kurals/0654.md) — Purity in Action
+- [Kural 662](../kurals/0662.md) — Power in Action
+- [Kural 669](../kurals/0669.md) — Power in Action
+- [Kural 789](../kurals/0789.md) — Friendship
+- [Kural 805](../kurals/0805.md) — Familiarity
+- [Kural 806](../kurals/0806.md) — Familiarity
+- [Kural 807](../kurals/0807.md) — Familiarity
+- [Kural 808](../kurals/0808.md) — Familiarity
+- [Kural 852](../kurals/0852.md) — Hostility
+- [Kural 854](../kurals/0854.md) — Hostility
+- [Kural 855](../kurals/0855.md) — Hostility
+- [Kural 858](../kurals/0858.md) — Hostility
+- [Kural 986](../kurals/0986.md) — Perfectness
+- [Kural 1029](../kurals/1029.md) — The Way of Maintaining the Family
+- [Kural 1049](../kurals/1049.md) — Poverty
+- [Kural 1052](../kurals/1052.md) — Mendicancy
+- [Kural 1060](../kurals/1060.md) — Mendicancy
+- [Kural 1151](../kurals/1151.md) — Separation unendurable
+- [Kural 1160](../kurals/1160.md) — Separation unendurable
+- [Kural 1169](../kurals/1169.md) — Complainings
+- [Kural 1198](../kurals/1198.md) — The Solitary Anguish
+- [Kural 1208](../kurals/1208.md) — Sad Memories
+- [Kural 1245](../kurals/1245.md) — Soliloquy
+- [Kural 1263](../kurals/1263.md) — Mutual Desire
+- [Kural 1282](../kurals/1282.md) — Desire for Reunion
+- [Kural 1304](../kurals/1304.md) — Pouting
+- [Kural 1322](../kurals/1322.md) — The Pleasures of Temporary Variance
+- [Kural 1327](../kurals/1327.md) — The Pleasures of Temporary Variance

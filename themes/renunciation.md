@@ -1,0 +1,79 @@
+---
+type: Theme
+title: "Renunciation"
+title_ta: "துறவு"
+description: "Abandonment of worldly attachments, possessions, or desires."
+---
+
+Abandonment of worldly attachments, possessions, or desires.
+
+- [Kural 2](../kurals/0002.md) — The Praise of God
+- [Kural 3](../kurals/0003.md) — The Praise of God
+- [Kural 4](../kurals/0004.md) — The Praise of God
+- [Kural 5](../kurals/0005.md) — The Praise of God
+- [Kural 6](../kurals/0006.md) — The Praise of God
+- [Kural 7](../kurals/0007.md) — The Praise of God
+- [Kural 8](../kurals/0008.md) — The Praise of God
+- [Kural 9](../kurals/0009.md) — The Praise of God
+- [Kural 10](../kurals/0010.md) — The Praise of God
+- [Kural 21](../kurals/0021.md) — The Greatness of Ascetics
+- [Kural 22](../kurals/0022.md) — The Greatness of Ascetics
+- [Kural 23](../kurals/0023.md) — The Greatness of Ascetics
+- [Kural 24](../kurals/0024.md) — The Greatness of Ascetics
+- [Kural 25](../kurals/0025.md) — The Greatness of Ascetics
+- [Kural 38](../kurals/0038.md) — Assertion of the Strength of Virtue
+- [Kural 46](../kurals/0046.md) — Domestic Life
+- [Kural 48](../kurals/0048.md) — Domestic Life
+- [Kural 121](../kurals/0121.md) — The Possession of Self-restraint
+- [Kural 124](../kurals/0124.md) — The Possession of Self-restraint
+- [Kural 126](../kurals/0126.md) — The Possession of Self-restraint
+- [Kural 159](../kurals/0159.md) — The Possession of Patience, Forbearance
+- [Kural 173](../kurals/0173.md) — Not Coveting
+- [Kural 174](../kurals/0174.md) — Not Coveting
+- [Kural 234](../kurals/0234.md) — Renown
+- [Kural 242](../kurals/0242.md) — Compassion
+- [Kural 247](../kurals/0247.md) — Compassion
+- [Kural 258](../kurals/0258.md) — Abstinence from Flesh
+- [Kural 260](../kurals/0260.md) — Abstinence from Flesh
+- [Kural 263](../kurals/0263.md) — Penance
+- [Kural 268](../kurals/0268.md) — Penance
+- [Kural 275](../kurals/0275.md) — Imposture
+- [Kural 276](../kurals/0276.md) — Imposture
+- [Kural 280](../kurals/0280.md) — Imposture
+- [Kural 310](../kurals/0310.md) — Restraining Anger
+- [Kural 325](../kurals/0325.md) — Not killing
+- [Kural 338](../kurals/0338.md) — Instability
+- [Kural 339](../kurals/0339.md) — Instability
+- [Kural 340](../kurals/0340.md) — Instability
+- [Kural 341](../kurals/0341.md) — Renunciation
+- [Kural 342](../kurals/0342.md) — Renunciation
+- [Kural 343](../kurals/0343.md) — Renunciation
+- [Kural 344](../kurals/0344.md) — Renunciation
+- [Kural 345](../kurals/0345.md) — Renunciation
+- [Kural 346](../kurals/0346.md) — Renunciation
+- [Kural 347](../kurals/0347.md) — Renunciation
+- [Kural 348](../kurals/0348.md) — Renunciation
+- [Kural 349](../kurals/0349.md) — Renunciation
+- [Kural 350](../kurals/0350.md) — Renunciation
+- [Kural 352](../kurals/0352.md) — Truth-Conciousness
+- [Kural 353](../kurals/0353.md) — Truth-Conciousness
+- [Kural 356](../kurals/0356.md) — Truth-Conciousness
+- [Kural 357](../kurals/0357.md) — Truth-Conciousness
+- [Kural 358](../kurals/0358.md) — Truth-Conciousness
+- [Kural 359](../kurals/0359.md) — Truth-Conciousness
+- [Kural 361](../kurals/0361.md) — Curbing of Desire
+- [Kural 362](../kurals/0362.md) — Curbing of Desire
+- [Kural 363](../kurals/0363.md) — Curbing of Desire
+- [Kural 364](../kurals/0364.md) — Curbing of Desire
+- [Kural 365](../kurals/0365.md) — Curbing of Desire
+- [Kural 367](../kurals/0367.md) — Curbing of Desire
+- [Kural 368](../kurals/0368.md) — Curbing of Desire
+- [Kural 369](../kurals/0369.md) — Curbing of Desire
+- [Kural 370](../kurals/0370.md) — Curbing of Desire
+- [Kural 378](../kurals/0378.md) — Fate
+- [Kural 397](../kurals/0397.md) — Learning
+- [Kural 413](../kurals/0413.md) — Hearing
+- [Kural 777](../kurals/0777.md) — Military Spirit
+- [Kural 968](../kurals/0968.md) — Honour
+- [Kural 1036](../kurals/1036.md) — Farming
+- [Kural 1050](../kurals/1050.md) — Poverty

@@ -1,0 +1,97 @@
+---
+type: Theme
+title: "Enmity"
+title_ta: "பகை"
+description: "Hostility, opposition, or conflict with adversaries."
+---
+
+Hostility, opposition, or conflict with adversaries.
+
+- [Kural 158](../kurals/0158.md) — The Possession of Patience, Forbearance
+- [Kural 165](../kurals/0165.md) — Not Envying
+- [Kural 203](../kurals/0203.md) — Dread of Evil Deeds
+- [Kural 264](../kurals/0264.md) — Penance
+- [Kural 313](../kurals/0313.md) — Not doing Evil
+- [Kural 421](../kurals/0421.md) — The Possession of Knowledge
+- [Kural 440](../kurals/0440.md) — The Correction of Faults
+- [Kural 446](../kurals/0446.md) — Seeking the Aid of Great Men
+- [Kural 450](../kurals/0450.md) — Seeking the Aid of Great Men
+- [Kural 465](../kurals/0465.md) — Acting after due Consideration
+- [Kural 471](../kurals/0471.md) — The Knowledge of Power
+- [Kural 481](../kurals/0481.md) — Knowing the fitting Time
+- [Kural 488](../kurals/0488.md) — Knowing the fitting Time
+- [Kural 493](../kurals/0493.md) — Knowing the Place
+- [Kural 494](../kurals/0494.md) — Knowing the Place
+- [Kural 498](../kurals/0498.md) — Knowing the Place
+- [Kural 499](../kurals/0499.md) — Knowing the Place
+- [Kural 579](../kurals/0579.md) — Benignity
+- [Kural 608](../kurals/0608.md) — Unsluggishness
+- [Kural 630](../kurals/0630.md) — Hopefulness in Trouble
+- [Kural 633](../kurals/0633.md) — The Office of Minister of state
+- [Kural 639](../kurals/0639.md) — The Office of Minister of state
+- [Kural 647](../kurals/0647.md) — Power of Speech
+- [Kural 674](../kurals/0674.md) — Modes of Action
+- [Kural 679](../kurals/0679.md) — Modes of Action
+- [Kural 691](../kurals/0691.md) — Conduct in the Presence of the King
+- [Kural 709](../kurals/0709.md) — The Knowledge of Indications
+- [Kural 735](../kurals/0735.md) — The Land
+- [Kural 744](../kurals/0744.md) — The Fortification
+- [Kural 747](../kurals/0747.md) — The Fortification
+- [Kural 748](../kurals/0748.md) — The Fortification
+- [Kural 749](../kurals/0749.md) — The Fortification
+- [Kural 759](../kurals/0759.md) — Way of Accumulating Wealth
+- [Kural 763](../kurals/0763.md) — The Excellence of an Army
+- [Kural 765](../kurals/0765.md) — The Excellence of an Army
+- [Kural 767](../kurals/0767.md) — The Excellence of an Army
+- [Kural 771](../kurals/0771.md) — Military Spirit
+- [Kural 773](../kurals/0773.md) — Military Spirit
+- [Kural 817](../kurals/0817.md) — Evil Friendship
+- [Kural 821](../kurals/0821.md) — Unreal Friendship
+- [Kural 827](../kurals/0827.md) — Unreal Friendship
+- [Kural 828](../kurals/0828.md) — Unreal Friendship
+- [Kural 830](../kurals/0830.md) — Unreal Friendship
+- [Kural 851](../kurals/0851.md) — Hostility
+- [Kural 852](../kurals/0852.md) — Hostility
+- [Kural 853](../kurals/0853.md) — Hostility
+- [Kural 854](../kurals/0854.md) — Hostility
+- [Kural 855](../kurals/0855.md) — Hostility
+- [Kural 856](../kurals/0856.md) — Hostility
+- [Kural 857](../kurals/0857.md) — Hostility
+- [Kural 858](../kurals/0858.md) — Hostility
+- [Kural 859](../kurals/0859.md) — Hostility
+- [Kural 860](../kurals/0860.md) — Hostility
+- [Kural 861](../kurals/0861.md) — The Might of Hatred
+- [Kural 862](../kurals/0862.md) — The Might of Hatred
+- [Kural 863](../kurals/0863.md) — The Might of Hatred
+- [Kural 865](../kurals/0865.md) — The Might of Hatred
+- [Kural 866](../kurals/0866.md) — The Might of Hatred
+- [Kural 867](../kurals/0867.md) — The Might of Hatred
+- [Kural 868](../kurals/0868.md) — The Might of Hatred
+- [Kural 869](../kurals/0869.md) — The Might of Hatred
+- [Kural 870](../kurals/0870.md) — The Might of Hatred
+- [Kural 871](../kurals/0871.md) — Knowing the Quality of Hate
+- [Kural 872](../kurals/0872.md) — Knowing the Quality of Hate
+- [Kural 873](../kurals/0873.md) — Knowing the Quality of Hate
+- [Kural 874](../kurals/0874.md) — Knowing the Quality of Hate
+- [Kural 875](../kurals/0875.md) — Knowing the Quality of Hate
+- [Kural 876](../kurals/0876.md) — Knowing the Quality of Hate
+- [Kural 877](../kurals/0877.md) — Knowing the Quality of Hate
+- [Kural 878](../kurals/0878.md) — Knowing the Quality of Hate
+- [Kural 879](../kurals/0879.md) — Knowing the Quality of Hate
+- [Kural 880](../kurals/0880.md) — Knowing the Quality of Hate
+- [Kural 881](../kurals/0881.md) — Enmity within
+- [Kural 882](../kurals/0882.md) — Enmity within
+- [Kural 883](../kurals/0883.md) — Enmity within
+- [Kural 884](../kurals/0884.md) — Enmity within
+- [Kural 885](../kurals/0885.md) — Enmity within
+- [Kural 886](../kurals/0886.md) — Enmity within
+- [Kural 887](../kurals/0887.md) — Enmity within
+- [Kural 888](../kurals/0888.md) — Enmity within
+- [Kural 889](../kurals/0889.md) — Enmity within
+- [Kural 890](../kurals/0890.md) — Enmity within
+- [Kural 895](../kurals/0895.md) — Not Offending the Great
+- [Kural 900](../kurals/0900.md) — Not Offending the Great
+- [Kural 985](../kurals/0985.md) — Perfectness
+- [Kural 995](../kurals/0995.md) — Courtesy
+- [Kural 998](../kurals/0998.md) — Courtesy
+- [Kural 1165](../kurals/1165.md) — Complainings

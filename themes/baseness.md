@@ -1,0 +1,121 @@
+---
+type: Theme
+title: "Baseness"
+title_ta: "இழிவு"
+description: "Meanness, low character, or dishonorable conduct."
+---
+
+Meanness, low character, or dishonorable conduct.
+
+- [Kural 26](../kurals/0026.md) — The Greatness of Ascetics
+- [Kural 53](../kurals/0053.md) — The Worth of a Wife
+- [Kural 72](../kurals/0072.md) — The Possession of Love
+- [Kural 77](../kurals/0077.md) — The Possession of Love
+- [Kural 82](../kurals/0082.md) — Hospitality
+- [Kural 98](../kurals/0098.md) — The Utterance of Pleasant Words
+- [Kural 110](../kurals/0110.md) — Gratitude
+- [Kural 114](../kurals/0114.md) — Impartiality
+- [Kural 133](../kurals/0133.md) — The Possession of Decorum
+- [Kural 135](../kurals/0135.md) — The Possession of Decorum
+- [Kural 137](../kurals/0137.md) — The Possession of Decorum
+- [Kural 142](../kurals/0142.md) — Not coveting another"s Wife
+- [Kural 143](../kurals/0143.md) — Not coveting another"s Wife
+- [Kural 144](../kurals/0144.md) — Not coveting another"s Wife
+- [Kural 145](../kurals/0145.md) — Not coveting another"s Wife
+- [Kural 146](../kurals/0146.md) — Not coveting another"s Wife
+- [Kural 163](../kurals/0163.md) — Not Envying
+- [Kural 168](../kurals/0168.md) — Not Envying
+- [Kural 175](../kurals/0175.md) — Not Coveting
+- [Kural 176](../kurals/0176.md) — Not Coveting
+- [Kural 182](../kurals/0182.md) — Not Backbiting
+- [Kural 188](../kurals/0188.md) — Not Backbiting
+- [Kural 189](../kurals/0189.md) — Not Backbiting
+- [Kural 196](../kurals/0196.md) — Against Vain Speaking
+- [Kural 204](../kurals/0204.md) — Dread of Evil Deeds
+- [Kural 214](../kurals/0214.md) — Duty to Society
+- [Kural 229](../kurals/0229.md) — Giving
+- [Kural 239](../kurals/0239.md) — Renown
+- [Kural 240](../kurals/0240.md) — Renown
+- [Kural 241](../kurals/0241.md) — Compassion
+- [Kural 246](../kurals/0246.md) — Compassion
+- [Kural 276](../kurals/0276.md) — Imposture
+- [Kural 277](../kurals/0277.md) — Imposture
+- [Kural 285](../kurals/0285.md) — The Absence of Fraud
+- [Kural 329](../kurals/0329.md) — Not killing
+- [Kural 395](../kurals/0395.md) — Learning
+- [Kural 406](../kurals/0406.md) — Ignorance
+- [Kural 432](../kurals/0432.md) — The Correction of Faults
+- [Kural 438](../kurals/0438.md) — The Correction of Faults
+- [Kural 451](../kurals/0451.md) — Avoiding mean Associations
+- [Kural 455](../kurals/0455.md) — Avoiding mean Associations
+- [Kural 456](../kurals/0456.md) — Avoiding mean Associations
+- [Kural 460](../kurals/0460.md) — Avoiding mean Associations
+- [Kural 505](../kurals/0505.md) — Selection and Confidence
+- [Kural 548](../kurals/0548.md) — The Right Sceptre
+- [Kural 551](../kurals/0551.md) — The Cruel Sceptre
+- [Kural 552](../kurals/0552.md) — The Cruel Sceptre
+- [Kural 565](../kurals/0565.md) — Absence of Terrorism
+- [Kural 572](../kurals/0572.md) — Benignity
+- [Kural 601](../kurals/0601.md) — Unsluggishness
+- [Kural 608](../kurals/0608.md) — Unsluggishness
+- [Kural 609](../kurals/0609.md) — Unsluggishness
+- [Kural 657](../kurals/0657.md) — Purity in Action
+- [Kural 800](../kurals/0800.md) — Investigation in forming Friendships
+- [Kural 811](../kurals/0811.md) — Evil Friendship
+- [Kural 813](../kurals/0813.md) — Evil Friendship
+- [Kural 815](../kurals/0815.md) — Evil Friendship
+- [Kural 833](../kurals/0833.md) — Folly
+- [Kural 851](../kurals/0851.md) — Hostility
+- [Kural 863](../kurals/0863.md) — The Might of Hatred
+- [Kural 864](../kurals/0864.md) — The Might of Hatred
+- [Kural 865](../kurals/0865.md) — The Might of Hatred
+- [Kural 868](../kurals/0868.md) — The Might of Hatred
+- [Kural 880](../kurals/0880.md) — Knowing the Quality of Hate
+- [Kural 903](../kurals/0903.md) — Being led by Women
+- [Kural 904](../kurals/0904.md) — Being led by Women
+- [Kural 905](../kurals/0905.md) — Being led by Women
+- [Kural 906](../kurals/0906.md) — Being led by Women
+- [Kural 907](../kurals/0907.md) — Being led by Women
+- [Kural 914](../kurals/0914.md) — Wanton Women
+- [Kural 916](../kurals/0916.md) — Wanton Women
+- [Kural 919](../kurals/0919.md) — Wanton Women
+- [Kural 924](../kurals/0924.md) — Not Drinking Palm-Wine
+- [Kural 958](../kurals/0958.md) — Nobility
+- [Kural 961](../kurals/0961.md) — Honour
+- [Kural 962](../kurals/0962.md) — Honour
+- [Kural 966](../kurals/0966.md) — Honour
+- [Kural 967](../kurals/0967.md) — Honour
+- [Kural 971](../kurals/0971.md) — Greatness
+- [Kural 973](../kurals/0973.md) — Greatness
+- [Kural 976](../kurals/0976.md) — Greatness
+- [Kural 977](../kurals/0977.md) — Greatness
+- [Kural 978](../kurals/0978.md) — Greatness
+- [Kural 979](../kurals/0979.md) — Greatness
+- [Kural 980](../kurals/0980.md) — Greatness
+- [Kural 990](../kurals/0990.md) — Perfectness
+- [Kural 996](../kurals/0996.md) — Courtesy
+- [Kural 998](../kurals/0998.md) — Courtesy
+- [Kural 1000](../kurals/1000.md) — Courtesy
+- [Kural 1002](../kurals/1002.md) — Wealth without Benefaction
+- [Kural 1003](../kurals/1003.md) — Wealth without Benefaction
+- [Kural 1004](../kurals/1004.md) — Wealth without Benefaction
+- [Kural 1006](../kurals/1006.md) — Wealth without Benefaction
+- [Kural 1007](../kurals/1007.md) — Wealth without Benefaction
+- [Kural 1008](../kurals/1008.md) — Wealth without Benefaction
+- [Kural 1009](../kurals/1009.md) — Wealth without Benefaction
+- [Kural 1018](../kurals/1018.md) — Shame
+- [Kural 1019](../kurals/1019.md) — Shame
+- [Kural 1020](../kurals/1020.md) — Shame
+- [Kural 1044](../kurals/1044.md) — Poverty
+- [Kural 1047](../kurals/1047.md) — Poverty
+- [Kural 1068](../kurals/1068.md) — The Dread of Mendicancy
+- [Kural 1071](../kurals/1071.md) — Baseness
+- [Kural 1072](../kurals/1072.md) — Baseness
+- [Kural 1073](../kurals/1073.md) — Baseness
+- [Kural 1074](../kurals/1074.md) — Baseness
+- [Kural 1075](../kurals/1075.md) — Baseness
+- [Kural 1076](../kurals/1076.md) — Baseness
+- [Kural 1077](../kurals/1077.md) — Baseness
+- [Kural 1078](../kurals/1078.md) — Baseness
+- [Kural 1079](../kurals/1079.md) — Baseness
+- [Kural 1080](../kurals/1080.md) — Baseness

@@ -1,0 +1,108 @@
+---
+type: Theme
+title: "Compassion"
+title_ta: "அருள்"
+description: "Kindness, mercy, or empathy toward those who suffer, including animals and dependents."
+---
+
+Kindness, mercy, or empathy toward those who suffer, including animals and dependents.
+
+- [Kural 30](../kurals/0030.md) — The Greatness of Ascetics
+- [Kural 42](../kurals/0042.md) — Domestic Life
+- [Kural 72](../kurals/0072.md) — The Possession of Love
+- [Kural 77](../kurals/0077.md) — The Possession of Love
+- [Kural 90](../kurals/0090.md) — Hospitality
+- [Kural 91](../kurals/0091.md) — The Utterance of Pleasant Words
+- [Kural 93](../kurals/0093.md) — The Utterance of Pleasant Words
+- [Kural 97](../kurals/0097.md) — The Utterance of Pleasant Words
+- [Kural 98](../kurals/0098.md) — The Utterance of Pleasant Words
+- [Kural 103](../kurals/0103.md) — Gratitude
+- [Kural 203](../kurals/0203.md) — Dread of Evil Deeds
+- [Kural 206](../kurals/0206.md) — Dread of Evil Deeds
+- [Kural 212](../kurals/0212.md) — Duty to Society
+- [Kural 213](../kurals/0213.md) — Duty to Society
+- [Kural 214](../kurals/0214.md) — Duty to Society
+- [Kural 215](../kurals/0215.md) — Duty to Society
+- [Kural 217](../kurals/0217.md) — Duty to Society
+- [Kural 219](../kurals/0219.md) — Duty to Society
+- [Kural 221](../kurals/0221.md) — Giving
+- [Kural 224](../kurals/0224.md) — Giving
+- [Kural 225](../kurals/0225.md) — Giving
+- [Kural 226](../kurals/0226.md) — Giving
+- [Kural 227](../kurals/0227.md) — Giving
+- [Kural 232](../kurals/0232.md) — Renown
+- [Kural 241](../kurals/0241.md) — Compassion
+- [Kural 242](../kurals/0242.md) — Compassion
+- [Kural 243](../kurals/0243.md) — Compassion
+- [Kural 244](../kurals/0244.md) — Compassion
+- [Kural 245](../kurals/0245.md) — Compassion
+- [Kural 246](../kurals/0246.md) — Compassion
+- [Kural 247](../kurals/0247.md) — Compassion
+- [Kural 248](../kurals/0248.md) — Compassion
+- [Kural 249](../kurals/0249.md) — Compassion
+- [Kural 250](../kurals/0250.md) — Compassion
+- [Kural 251](../kurals/0251.md) — Abstinence from Flesh
+- [Kural 252](../kurals/0252.md) — Abstinence from Flesh
+- [Kural 253](../kurals/0253.md) — Abstinence from Flesh
+- [Kural 254](../kurals/0254.md) — Abstinence from Flesh
+- [Kural 255](../kurals/0255.md) — Abstinence from Flesh
+- [Kural 256](../kurals/0256.md) — Abstinence from Flesh
+- [Kural 257](../kurals/0257.md) — Abstinence from Flesh
+- [Kural 258](../kurals/0258.md) — Abstinence from Flesh
+- [Kural 259](../kurals/0259.md) — Abstinence from Flesh
+- [Kural 260](../kurals/0260.md) — Abstinence from Flesh
+- [Kural 261](../kurals/0261.md) — Penance
+- [Kural 285](../kurals/0285.md) — The Absence of Fraud
+- [Kural 311](../kurals/0311.md) — Not doing Evil
+- [Kural 314](../kurals/0314.md) — Not doing Evil
+- [Kural 315](../kurals/0315.md) — Not doing Evil
+- [Kural 316](../kurals/0316.md) — Not doing Evil
+- [Kural 317](../kurals/0317.md) — Not doing Evil
+- [Kural 318](../kurals/0318.md) — Not doing Evil
+- [Kural 320](../kurals/0320.md) — Not doing Evil
+- [Kural 321](../kurals/0321.md) — Not killing
+- [Kural 322](../kurals/0322.md) — Not killing
+- [Kural 323](../kurals/0323.md) — Not killing
+- [Kural 324](../kurals/0324.md) — Not killing
+- [Kural 325](../kurals/0325.md) — Not killing
+- [Kural 326](../kurals/0326.md) — Not killing
+- [Kural 327](../kurals/0327.md) — Not killing
+- [Kural 328](../kurals/0328.md) — Not killing
+- [Kural 329](../kurals/0329.md) — Not killing
+- [Kural 330](../kurals/0330.md) — Not killing
+- [Kural 390](../kurals/0390.md) — The Greatness of a King
+- [Kural 544](../kurals/0544.md) — The Right Sceptre
+- [Kural 555](../kurals/0555.md) — The Cruel Sceptre
+- [Kural 557](../kurals/0557.md) — The Cruel Sceptre
+- [Kural 566](../kurals/0566.md) — Absence of Terrorism
+- [Kural 571](../kurals/0571.md) — Benignity
+- [Kural 572](../kurals/0572.md) — Benignity
+- [Kural 573](../kurals/0573.md) — Benignity
+- [Kural 574](../kurals/0574.md) — Benignity
+- [Kural 575](../kurals/0575.md) — Benignity
+- [Kural 576](../kurals/0576.md) — Benignity
+- [Kural 577](../kurals/0577.md) — Benignity
+- [Kural 578](../kurals/0578.md) — Benignity
+- [Kural 579](../kurals/0579.md) — Benignity
+- [Kural 615](../kurals/0615.md) — Manly Effort
+- [Kural 755](../kurals/0755.md) — Way of Accumulating Wealth
+- [Kural 757](../kurals/0757.md) — Way of Accumulating Wealth
+- [Kural 773](../kurals/0773.md) — Military Spirit
+- [Kural 787](../kurals/0787.md) — Friendship
+- [Kural 788](../kurals/0788.md) — Friendship
+- [Kural 874](../kurals/0874.md) — Knowing the Quality of Hate
+- [Kural 983](../kurals/0983.md) — Perfectness
+- [Kural 984](../kurals/0984.md) — Perfectness
+- [Kural 987](../kurals/0987.md) — Perfectness
+- [Kural 992](../kurals/0992.md) — Courtesy
+- [Kural 1032](../kurals/1032.md) — Farming
+- [Kural 1055](../kurals/1055.md) — Mendicancy
+- [Kural 1056](../kurals/1056.md) — Mendicancy
+- [Kural 1057](../kurals/1057.md) — Mendicancy
+- [Kural 1069](../kurals/1069.md) — The Dread of Mendicancy
+- [Kural 1070](../kurals/1070.md) — The Dread of Mendicancy
+- [Kural 1140](../kurals/1140.md) — The Abandonment of Reserve
+- [Kural 1243](../kurals/1243.md) — Soliloquy
+- [Kural 1293](../kurals/1293.md) — Expostulation with Oneself
+- [Kural 1303](../kurals/1303.md) — Pouting
+- [Kural 1304](../kurals/1304.md) — Pouting

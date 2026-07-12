@@ -1,0 +1,168 @@
+---
+type: Theme
+title: "Knowledge and Ignorance"
+title_ta: "அறிவும் அறியாமையும்"
+description: "The presence or absence of learning, wisdom, or understanding and their effects."
+---
+
+The presence or absence of learning, wisdom, or understanding and their effects.
+
+- [Kural 1](../kurals/0001.md) — The Praise of God
+- [Kural 2](../kurals/0002.md) — The Praise of God
+- [Kural 5](../kurals/0005.md) — The Praise of God
+- [Kural 9](../kurals/0009.md) — The Praise of God
+- [Kural 27](../kurals/0027.md) — The Greatness of Ascetics
+- [Kural 61](../kurals/0061.md) — The Wealth of Children
+- [Kural 67](../kurals/0067.md) — The Wealth of Children
+- [Kural 68](../kurals/0068.md) — The Wealth of Children
+- [Kural 76](../kurals/0076.md) — The Possession of Love
+- [Kural 89](../kurals/0089.md) — Hospitality
+- [Kural 123](../kurals/0123.md) — The Possession of Self-restraint
+- [Kural 130](../kurals/0130.md) — The Possession of Self-restraint
+- [Kural 140](../kurals/0140.md) — The Possession of Decorum
+- [Kural 141](../kurals/0141.md) — Not coveting another"s Wife
+- [Kural 198](../kurals/0198.md) — Against Vain Speaking
+- [Kural 199](../kurals/0199.md) — Against Vain Speaking
+- [Kural 243](../kurals/0243.md) — Compassion
+- [Kural 249](../kurals/0249.md) — Compassion
+- [Kural 299](../kurals/0299.md) — Veracity
+- [Kural 315](../kurals/0315.md) — Not doing Evil
+- [Kural 331](../kurals/0331.md) — Instability
+- [Kural 334](../kurals/0334.md) — Instability
+- [Kural 337](../kurals/0337.md) — Instability
+- [Kural 348](../kurals/0348.md) — Renunciation
+- [Kural 351](../kurals/0351.md) — Truth-Conciousness
+- [Kural 352](../kurals/0352.md) — Truth-Conciousness
+- [Kural 353](../kurals/0353.md) — Truth-Conciousness
+- [Kural 354](../kurals/0354.md) — Truth-Conciousness
+- [Kural 355](../kurals/0355.md) — Truth-Conciousness
+- [Kural 356](../kurals/0356.md) — Truth-Conciousness
+- [Kural 357](../kurals/0357.md) — Truth-Conciousness
+- [Kural 358](../kurals/0358.md) — Truth-Conciousness
+- [Kural 359](../kurals/0359.md) — Truth-Conciousness
+- [Kural 360](../kurals/0360.md) — Truth-Conciousness
+- [Kural 372](../kurals/0372.md) — Fate
+- [Kural 373](../kurals/0373.md) — Fate
+- [Kural 374](../kurals/0374.md) — Fate
+- [Kural 382](../kurals/0382.md) — The Greatness of a King
+- [Kural 383](../kurals/0383.md) — The Greatness of a King
+- [Kural 391](../kurals/0391.md) — Learning
+- [Kural 392](../kurals/0392.md) — Learning
+- [Kural 393](../kurals/0393.md) — Learning
+- [Kural 394](../kurals/0394.md) — Learning
+- [Kural 395](../kurals/0395.md) — Learning
+- [Kural 396](../kurals/0396.md) — Learning
+- [Kural 397](../kurals/0397.md) — Learning
+- [Kural 398](../kurals/0398.md) — Learning
+- [Kural 399](../kurals/0399.md) — Learning
+- [Kural 400](../kurals/0400.md) — Learning
+- [Kural 401](../kurals/0401.md) — Ignorance
+- [Kural 402](../kurals/0402.md) — Ignorance
+- [Kural 403](../kurals/0403.md) — Ignorance
+- [Kural 404](../kurals/0404.md) — Ignorance
+- [Kural 405](../kurals/0405.md) — Ignorance
+- [Kural 406](../kurals/0406.md) — Ignorance
+- [Kural 407](../kurals/0407.md) — Ignorance
+- [Kural 408](../kurals/0408.md) — Ignorance
+- [Kural 409](../kurals/0409.md) — Ignorance
+- [Kural 410](../kurals/0410.md) — Ignorance
+- [Kural 411](../kurals/0411.md) — Hearing
+- [Kural 412](../kurals/0412.md) — Hearing
+- [Kural 413](../kurals/0413.md) — Hearing
+- [Kural 414](../kurals/0414.md) — Hearing
+- [Kural 415](../kurals/0415.md) — Hearing
+- [Kural 416](../kurals/0416.md) — Hearing
+- [Kural 417](../kurals/0417.md) — Hearing
+- [Kural 418](../kurals/0418.md) — Hearing
+- [Kural 419](../kurals/0419.md) — Hearing
+- [Kural 420](../kurals/0420.md) — Hearing
+- [Kural 421](../kurals/0421.md) — The Possession of Knowledge
+- [Kural 422](../kurals/0422.md) — The Possession of Knowledge
+- [Kural 423](../kurals/0423.md) — The Possession of Knowledge
+- [Kural 424](../kurals/0424.md) — The Possession of Knowledge
+- [Kural 425](../kurals/0425.md) — The Possession of Knowledge
+- [Kural 426](../kurals/0426.md) — The Possession of Knowledge
+- [Kural 427](../kurals/0427.md) — The Possession of Knowledge
+- [Kural 428](../kurals/0428.md) — The Possession of Knowledge
+- [Kural 429](../kurals/0429.md) — The Possession of Knowledge
+- [Kural 430](../kurals/0430.md) — The Possession of Knowledge
+- [Kural 452](../kurals/0452.md) — Avoiding mean Associations
+- [Kural 453](../kurals/0453.md) — Avoiding mean Associations
+- [Kural 454](../kurals/0454.md) — Avoiding mean Associations
+- [Kural 472](../kurals/0472.md) — The Knowledge of Power
+- [Kural 473](../kurals/0473.md) — The Knowledge of Power
+- [Kural 503](../kurals/0503.md) — Selection and Confidence
+- [Kural 507](../kurals/0507.md) — Selection and Confidence
+- [Kural 513](../kurals/0513.md) — Selection and Employment
+- [Kural 532](../kurals/0532.md) — Unforgetfulness
+- [Kural 538](../kurals/0538.md) — Unforgetfulness
+- [Kural 560](../kurals/0560.md) — The Cruel Sceptre
+- [Kural 570](../kurals/0570.md) — Absence of Terrorism
+- [Kural 618](../kurals/0618.md) — Manly Effort
+- [Kural 622](../kurals/0622.md) — Hopefulness in Trouble
+- [Kural 632](../kurals/0632.md) — The Office of Minister of state
+- [Kural 635](../kurals/0635.md) — The Office of Minister of state
+- [Kural 636](../kurals/0636.md) — The Office of Minister of state
+- [Kural 637](../kurals/0637.md) — The Office of Minister of state
+- [Kural 638](../kurals/0638.md) — The Office of Minister of state
+- [Kural 650](../kurals/0650.md) — Power of Speech
+- [Kural 677](../kurals/0677.md) — Modes of Action
+- [Kural 682](../kurals/0682.md) — The Envoy
+- [Kural 683](../kurals/0683.md) — The Envoy
+- [Kural 684](../kurals/0684.md) — The Envoy
+- [Kural 686](../kurals/0686.md) — The Envoy
+- [Kural 701](../kurals/0701.md) — The Knowledge of Indications
+- [Kural 702](../kurals/0702.md) — The Knowledge of Indications
+- [Kural 704](../kurals/0704.md) — The Knowledge of Indications
+- [Kural 705](../kurals/0705.md) — The Knowledge of Indications
+- [Kural 708](../kurals/0708.md) — The Knowledge of Indications
+- [Kural 710](../kurals/0710.md) — The Knowledge of Indications
+- [Kural 714](../kurals/0714.md) — The Knowledge of the Council Chamber
+- [Kural 717](../kurals/0717.md) — The Knowledge of the Council Chamber
+- [Kural 718](../kurals/0718.md) — The Knowledge of the Council Chamber
+- [Kural 722](../kurals/0722.md) — Not to dread the Council
+- [Kural 724](../kurals/0724.md) — Not to dread the Council
+- [Kural 725](../kurals/0725.md) — Not to dread the Council
+- [Kural 726](../kurals/0726.md) — Not to dread the Council
+- [Kural 727](../kurals/0727.md) — Not to dread the Council
+- [Kural 728](../kurals/0728.md) — Not to dread the Council
+- [Kural 729](../kurals/0729.md) — Not to dread the Council
+- [Kural 730](../kurals/0730.md) — Not to dread the Council
+- [Kural 782](../kurals/0782.md) — Friendship
+- [Kural 783](../kurals/0783.md) — Friendship
+- [Kural 805](../kurals/0805.md) — Familiarity
+- [Kural 816](../kurals/0816.md) — Evil Friendship
+- [Kural 823](../kurals/0823.md) — Unreal Friendship
+- [Kural 831](../kurals/0831.md) — Folly
+- [Kural 834](../kurals/0834.md) — Folly
+- [Kural 836](../kurals/0836.md) — Folly
+- [Kural 838](../kurals/0838.md) — Folly
+- [Kural 841](../kurals/0841.md) — Ignorance
+- [Kural 842](../kurals/0842.md) — Ignorance
+- [Kural 843](../kurals/0843.md) — Ignorance
+- [Kural 844](../kurals/0844.md) — Ignorance
+- [Kural 845](../kurals/0845.md) — Ignorance
+- [Kural 846](../kurals/0846.md) — Ignorance
+- [Kural 847](../kurals/0847.md) — Ignorance
+- [Kural 848](../kurals/0848.md) — Ignorance
+- [Kural 849](../kurals/0849.md) — Ignorance
+- [Kural 850](../kurals/0850.md) — Ignorance
+- [Kural 857](../kurals/0857.md) — Hostility
+- [Kural 869](../kurals/0869.md) — The Might of Hatred
+- [Kural 870](../kurals/0870.md) — The Might of Hatred
+- [Kural 872](../kurals/0872.md) — Knowing the Quality of Hate
+- [Kural 918](../kurals/0918.md) — Wanton Women
+- [Kural 925](../kurals/0925.md) — Not Drinking Palm-Wine
+- [Kural 929](../kurals/0929.md) — Not Drinking Palm-Wine
+- [Kural 941](../kurals/0941.md) — Medicine
+- [Kural 948](../kurals/0948.md) — Medicine
+- [Kural 949](../kurals/0949.md) — Medicine
+- [Kural 950](../kurals/0950.md) — Medicine
+- [Kural 999](../kurals/0999.md) — Courtesy
+- [Kural 1022](../kurals/1022.md) — The Way of Maintaining the Family
+- [Kural 1037](../kurals/1037.md) — Farming
+- [Kural 1072](../kurals/1072.md) — Baseness
+- [Kural 1110](../kurals/1110.md) — Rejoicing in the Embrace
+- [Kural 1140](../kurals/1140.md) — The Abandonment of Reserve
+- [Kural 1142](../kurals/1142.md) — The Announcement of the Rumour
+- [Kural 1226](../kurals/1226.md) — Lamentations at Eventide

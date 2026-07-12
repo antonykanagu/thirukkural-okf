@@ -1,0 +1,122 @@
+---
+type: Theme
+title: "Speech"
+title_ta: "சொல்"
+description: "The use, power, quality, or consequences of spoken words."
+---
+
+The use, power, quality, or consequences of spoken words.
+
+- [Kural 28](../kurals/0028.md) — The Greatness of Ascetics
+- [Kural 35](../kurals/0035.md) — Assertion of the Strength of Virtue
+- [Kural 66](../kurals/0066.md) — The Wealth of Children
+- [Kural 91](../kurals/0091.md) — The Utterance of Pleasant Words
+- [Kural 92](../kurals/0092.md) — The Utterance of Pleasant Words
+- [Kural 93](../kurals/0093.md) — The Utterance of Pleasant Words
+- [Kural 94](../kurals/0094.md) — The Utterance of Pleasant Words
+- [Kural 95](../kurals/0095.md) — The Utterance of Pleasant Words
+- [Kural 96](../kurals/0096.md) — The Utterance of Pleasant Words
+- [Kural 97](../kurals/0097.md) — The Utterance of Pleasant Words
+- [Kural 98](../kurals/0098.md) — The Utterance of Pleasant Words
+- [Kural 99](../kurals/0099.md) — The Utterance of Pleasant Words
+- [Kural 100](../kurals/0100.md) — The Utterance of Pleasant Words
+- [Kural 119](../kurals/0119.md) — Impartiality
+- [Kural 127](../kurals/0127.md) — The Possession of Self-restraint
+- [Kural 128](../kurals/0128.md) — The Possession of Self-restraint
+- [Kural 129](../kurals/0129.md) — The Possession of Self-restraint
+- [Kural 139](../kurals/0139.md) — The Possession of Decorum
+- [Kural 159](../kurals/0159.md) — The Possession of Patience, Forbearance
+- [Kural 160](../kurals/0160.md) — The Possession of Patience, Forbearance
+- [Kural 181](../kurals/0181.md) — Not Backbiting
+- [Kural 184](../kurals/0184.md) — Not Backbiting
+- [Kural 185](../kurals/0185.md) — Not Backbiting
+- [Kural 186](../kurals/0186.md) — Not Backbiting
+- [Kural 187](../kurals/0187.md) — Not Backbiting
+- [Kural 189](../kurals/0189.md) — Not Backbiting
+- [Kural 191](../kurals/0191.md) — Against Vain Speaking
+- [Kural 192](../kurals/0192.md) — Against Vain Speaking
+- [Kural 193](../kurals/0193.md) — Against Vain Speaking
+- [Kural 194](../kurals/0194.md) — Against Vain Speaking
+- [Kural 195](../kurals/0195.md) — Against Vain Speaking
+- [Kural 196](../kurals/0196.md) — Against Vain Speaking
+- [Kural 197](../kurals/0197.md) — Against Vain Speaking
+- [Kural 198](../kurals/0198.md) — Against Vain Speaking
+- [Kural 199](../kurals/0199.md) — Against Vain Speaking
+- [Kural 200](../kurals/0200.md) — Against Vain Speaking
+- [Kural 291](../kurals/0291.md) — Veracity
+- [Kural 295](../kurals/0295.md) — Veracity
+- [Kural 386](../kurals/0386.md) — The Greatness of a King
+- [Kural 387](../kurals/0387.md) — The Greatness of a King
+- [Kural 389](../kurals/0389.md) — The Greatness of a King
+- [Kural 402](../kurals/0402.md) — Ignorance
+- [Kural 403](../kurals/0403.md) — Ignorance
+- [Kural 405](../kurals/0405.md) — Ignorance
+- [Kural 415](../kurals/0415.md) — Hearing
+- [Kural 416](../kurals/0416.md) — Hearing
+- [Kural 417](../kurals/0417.md) — Hearing
+- [Kural 419](../kurals/0419.md) — Hearing
+- [Kural 424](../kurals/0424.md) — The Possession of Knowledge
+- [Kural 525](../kurals/0525.md) — Cherishing Kinsmen
+- [Kural 564](../kurals/0564.md) — Absence of Terrorism
+- [Kural 566](../kurals/0566.md) — Absence of Terrorism
+- [Kural 567](../kurals/0567.md) — Absence of Terrorism
+- [Kural 634](../kurals/0634.md) — The Office of Minister of state
+- [Kural 635](../kurals/0635.md) — The Office of Minister of state
+- [Kural 641](../kurals/0641.md) — Power of Speech
+- [Kural 642](../kurals/0642.md) — Power of Speech
+- [Kural 643](../kurals/0643.md) — Power of Speech
+- [Kural 644](../kurals/0644.md) — Power of Speech
+- [Kural 645](../kurals/0645.md) — Power of Speech
+- [Kural 646](../kurals/0646.md) — Power of Speech
+- [Kural 647](../kurals/0647.md) — Power of Speech
+- [Kural 648](../kurals/0648.md) — Power of Speech
+- [Kural 649](../kurals/0649.md) — Power of Speech
+- [Kural 650](../kurals/0650.md) — Power of Speech
+- [Kural 664](../kurals/0664.md) — Power in Action
+- [Kural 682](../kurals/0682.md) — The Envoy
+- [Kural 683](../kurals/0683.md) — The Envoy
+- [Kural 684](../kurals/0684.md) — The Envoy
+- [Kural 685](../kurals/0685.md) — The Envoy
+- [Kural 686](../kurals/0686.md) — The Envoy
+- [Kural 687](../kurals/0687.md) — The Envoy
+- [Kural 689](../kurals/0689.md) — The Envoy
+- [Kural 694](../kurals/0694.md) — Conduct in the Presence of the King
+- [Kural 696](../kurals/0696.md) — Conduct in the Presence of the King
+- [Kural 697](../kurals/0697.md) — Conduct in the Presence of the King
+- [Kural 711](../kurals/0711.md) — The Knowledge of the Council Chamber
+- [Kural 712](../kurals/0712.md) — The Knowledge of the Council Chamber
+- [Kural 713](../kurals/0713.md) — The Knowledge of the Council Chamber
+- [Kural 715](../kurals/0715.md) — The Knowledge of the Council Chamber
+- [Kural 716](../kurals/0716.md) — The Knowledge of the Council Chamber
+- [Kural 717](../kurals/0717.md) — The Knowledge of the Council Chamber
+- [Kural 718](../kurals/0718.md) — The Knowledge of the Council Chamber
+- [Kural 719](../kurals/0719.md) — The Knowledge of the Council Chamber
+- [Kural 720](../kurals/0720.md) — The Knowledge of the Council Chamber
+- [Kural 721](../kurals/0721.md) — Not to dread the Council
+- [Kural 722](../kurals/0722.md) — Not to dread the Council
+- [Kural 723](../kurals/0723.md) — Not to dread the Council
+- [Kural 724](../kurals/0724.md) — Not to dread the Council
+- [Kural 725](../kurals/0725.md) — Not to dread the Council
+- [Kural 728](../kurals/0728.md) — Not to dread the Council
+- [Kural 730](../kurals/0730.md) — Not to dread the Council
+- [Kural 784](../kurals/0784.md) — Friendship
+- [Kural 795](../kurals/0795.md) — Investigation in forming Friendships
+- [Kural 872](../kurals/0872.md) — Knowing the Quality of Hate
+- [Kural 877](../kurals/0877.md) — Knowing the Quality of Hate
+- [Kural 953](../kurals/0953.md) — Nobility
+- [Kural 959](../kurals/0959.md) — Nobility
+- [Kural 980](../kurals/0980.md) — Greatness
+- [Kural 991](../kurals/0991.md) — Courtesy
+- [Kural 995](../kurals/0995.md) — Courtesy
+- [Kural 1044](../kurals/1044.md) — Poverty
+- [Kural 1046](../kurals/1046.md) — Poverty
+- [Kural 1076](../kurals/1076.md) — Baseness
+- [Kural 1078](../kurals/1078.md) — Baseness
+- [Kural 1096](../kurals/1096.md) — Recognition of the Signs 
+- [Kural 1097](../kurals/1097.md) — Recognition of the Signs 
+- [Kural 1100](../kurals/1100.md) — Recognition of the Signs 
+- [Kural 1121](../kurals/1121.md) — Declaration of Love"s special Excellence
+- [Kural 1144](../kurals/1144.md) — The Announcement of the Rumour
+- [Kural 1146](../kurals/1146.md) — The Announcement of the Rumour
+- [Kural 1147](../kurals/1147.md) — The Announcement of the Rumour
+- [Kural 1258](../kurals/1258.md) — Reserve Overcome

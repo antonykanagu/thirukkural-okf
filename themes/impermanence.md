@@ -1,0 +1,75 @@
+---
+type: Theme
+title: "Impermanence"
+title_ta: "நிலையாமை"
+description: "The transient nature of wealth, youth, life, status, or worldly conditions."
+---
+
+The transient nature of wealth, youth, life, status, or worldly conditions.
+
+- [Kural 10](../kurals/0010.md) — The Praise of God
+- [Kural 11](../kurals/0011.md) — The Blessing of Rain
+- [Kural 16](../kurals/0016.md) — The Blessing of Rain
+- [Kural 17](../kurals/0017.md) — The Blessing of Rain
+- [Kural 18](../kurals/0018.md) — The Blessing of Rain
+- [Kural 22](../kurals/0022.md) — The Greatness of Ascetics
+- [Kural 36](../kurals/0036.md) — Assertion of the Strength of Virtue
+- [Kural 38](../kurals/0038.md) — Assertion of the Strength of Virtue
+- [Kural 78](../kurals/0078.md) — The Possession of Love
+- [Kural 88](../kurals/0088.md) — Hospitality
+- [Kural 115](../kurals/0115.md) — Impartiality
+- [Kural 117](../kurals/0117.md) — Impartiality
+- [Kural 156](../kurals/0156.md) — The Possession of Patience, Forbearance
+- [Kural 173](../kurals/0173.md) — Not Coveting
+- [Kural 228](../kurals/0228.md) — Giving
+- [Kural 233](../kurals/0233.md) — Renown
+- [Kural 235](../kurals/0235.md) — Renown
+- [Kural 283](../kurals/0283.md) — The Absence of Fraud
+- [Kural 331](../kurals/0331.md) — Instability
+- [Kural 332](../kurals/0332.md) — Instability
+- [Kural 333](../kurals/0333.md) — Instability
+- [Kural 334](../kurals/0334.md) — Instability
+- [Kural 335](../kurals/0335.md) — Instability
+- [Kural 336](../kurals/0336.md) — Instability
+- [Kural 337](../kurals/0337.md) — Instability
+- [Kural 338](../kurals/0338.md) — Instability
+- [Kural 339](../kurals/0339.md) — Instability
+- [Kural 340](../kurals/0340.md) — Instability
+- [Kural 345](../kurals/0345.md) — Renunciation
+- [Kural 347](../kurals/0347.md) — Renunciation
+- [Kural 349](../kurals/0349.md) — Renunciation
+- [Kural 357](../kurals/0357.md) — Truth-Conciousness
+- [Kural 358](../kurals/0358.md) — Truth-Conciousness
+- [Kural 362](../kurals/0362.md) — Curbing of Desire
+- [Kural 375](../kurals/0375.md) — Fate
+- [Kural 376](../kurals/0376.md) — Fate
+- [Kural 379](../kurals/0379.md) — Fate
+- [Kural 398](../kurals/0398.md) — Learning
+- [Kural 400](../kurals/0400.md) — Learning
+- [Kural 437](../kurals/0437.md) — The Correction of Faults
+- [Kural 539](../kurals/0539.md) — Unforgetfulness
+- [Kural 564](../kurals/0564.md) — Absence of Terrorism
+- [Kural 566](../kurals/0566.md) — Absence of Terrorism
+- [Kural 592](../kurals/0592.md) — Energy
+- [Kural 593](../kurals/0593.md) — Energy
+- [Kural 624](../kurals/0624.md) — Hopefulness in Trouble
+- [Kural 626](../kurals/0626.md) — Hopefulness in Trouble
+- [Kural 627](../kurals/0627.md) — Hopefulness in Trouble
+- [Kural 628](../kurals/0628.md) — Hopefulness in Trouble
+- [Kural 629](../kurals/0629.md) — Hopefulness in Trouble
+- [Kural 660](../kurals/0660.md) — Purity in Action
+- [Kural 888](../kurals/0888.md) — Enmity within
+- [Kural 964](../kurals/0964.md) — Honour
+- [Kural 989](../kurals/0989.md) — Perfectness
+- [Kural 1001](../kurals/1001.md) — Wealth without Benefaction
+- [Kural 1004](../kurals/1004.md) — Wealth without Benefaction
+- [Kural 1009](../kurals/1009.md) — Wealth without Benefaction
+- [Kural 1010](../kurals/1010.md) — Wealth without Benefaction
+- [Kural 1048](../kurals/1048.md) — Poverty
+- [Kural 1049](../kurals/1049.md) — Poverty
+- [Kural 1153](../kurals/1153.md) — Separation unendurable
+- [Kural 1215](../kurals/1215.md) — The Visions of the Night
+- [Kural 1225](../kurals/1225.md) — Lamentations at Eventide
+- [Kural 1234](../kurals/1234.md) — Wasting Away
+- [Kural 1235](../kurals/1235.md) — Wasting Away
+- [Kural 1315](../kurals/1315.md) — Feigned Anger

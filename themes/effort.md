@@ -1,0 +1,173 @@
+---
+type: Theme
+title: "Effort"
+title_ta: "முயற்சி"
+description: "Diligence, exertion, industry, or active striving toward goals."
+---
+
+Diligence, exertion, industry, or active striving toward goals.
+
+- [Kural 8](../kurals/0008.md) — The Praise of God
+- [Kural 14](../kurals/0014.md) — The Blessing of Rain
+- [Kural 20](../kurals/0020.md) — The Blessing of Rain
+- [Kural 26](../kurals/0026.md) — The Greatness of Ascetics
+- [Kural 32](../kurals/0032.md) — Assertion of the Strength of Virtue
+- [Kural 33](../kurals/0033.md) — Assertion of the Strength of Virtue
+- [Kural 36](../kurals/0036.md) — Assertion of the Strength of Virtue
+- [Kural 38](../kurals/0038.md) — Assertion of the Strength of Virtue
+- [Kural 40](../kurals/0040.md) — Assertion of the Strength of Virtue
+- [Kural 47](../kurals/0047.md) — Domestic Life
+- [Kural 63](../kurals/0063.md) — The Wealth of Children
+- [Kural 81](../kurals/0081.md) — Hospitality
+- [Kural 212](../kurals/0212.md) — Duty to Society
+- [Kural 264](../kurals/0264.md) — Penance
+- [Kural 265](../kurals/0265.md) — Penance
+- [Kural 266](../kurals/0266.md) — Penance
+- [Kural 269](../kurals/0269.md) — Penance
+- [Kural 270](../kurals/0270.md) — Penance
+- [Kural 309](../kurals/0309.md) — Restraining Anger
+- [Kural 335](../kurals/0335.md) — Instability
+- [Kural 371](../kurals/0371.md) — Fate
+- [Kural 373](../kurals/0373.md) — Fate
+- [Kural 376](../kurals/0376.md) — Fate
+- [Kural 377](../kurals/0377.md) — Fate
+- [Kural 380](../kurals/0380.md) — Fate
+- [Kural 383](../kurals/0383.md) — The Greatness of a King
+- [Kural 391](../kurals/0391.md) — Learning
+- [Kural 396](../kurals/0396.md) — Learning
+- [Kural 397](../kurals/0397.md) — Learning
+- [Kural 398](../kurals/0398.md) — Learning
+- [Kural 414](../kurals/0414.md) — Hearing
+- [Kural 443](../kurals/0443.md) — Seeking the Aid of Great Men
+- [Kural 449](../kurals/0449.md) — Seeking the Aid of Great Men
+- [Kural 461](../kurals/0461.md) — Acting after due Consideration
+- [Kural 462](../kurals/0462.md) — Acting after due Consideration
+- [Kural 466](../kurals/0466.md) — Acting after due Consideration
+- [Kural 468](../kurals/0468.md) — Acting after due Consideration
+- [Kural 472](../kurals/0472.md) — The Knowledge of Power
+- [Kural 473](../kurals/0473.md) — The Knowledge of Power
+- [Kural 482](../kurals/0482.md) — Knowing the fitting Time
+- [Kural 483](../kurals/0483.md) — Knowing the fitting Time
+- [Kural 484](../kurals/0484.md) — Knowing the fitting Time
+- [Kural 485](../kurals/0485.md) — Knowing the fitting Time
+- [Kural 486](../kurals/0486.md) — Knowing the fitting Time
+- [Kural 489](../kurals/0489.md) — Knowing the fitting Time
+- [Kural 492](../kurals/0492.md) — Knowing the Place
+- [Kural 493](../kurals/0493.md) — Knowing the Place
+- [Kural 497](../kurals/0497.md) — Knowing the Place
+- [Kural 498](../kurals/0498.md) — Knowing the Place
+- [Kural 512](../kurals/0512.md) — Selection and Employment
+- [Kural 515](../kurals/0515.md) — Selection and Employment
+- [Kural 516](../kurals/0516.md) — Selection and Employment
+- [Kural 517](../kurals/0517.md) — Selection and Employment
+- [Kural 518](../kurals/0518.md) — Selection and Employment
+- [Kural 519](../kurals/0519.md) — Selection and Employment
+- [Kural 536](../kurals/0536.md) — Unforgetfulness
+- [Kural 537](../kurals/0537.md) — Unforgetfulness
+- [Kural 538](../kurals/0538.md) — Unforgetfulness
+- [Kural 540](../kurals/0540.md) — Unforgetfulness
+- [Kural 578](../kurals/0578.md) — Benignity
+- [Kural 591](../kurals/0591.md) — Energy
+- [Kural 592](../kurals/0592.md) — Energy
+- [Kural 593](../kurals/0593.md) — Energy
+- [Kural 594](../kurals/0594.md) — Energy
+- [Kural 595](../kurals/0595.md) — Energy
+- [Kural 596](../kurals/0596.md) — Energy
+- [Kural 597](../kurals/0597.md) — Energy
+- [Kural 598](../kurals/0598.md) — Energy
+- [Kural 599](../kurals/0599.md) — Energy
+- [Kural 600](../kurals/0600.md) — Energy
+- [Kural 601](../kurals/0601.md) — Unsluggishness
+- [Kural 602](../kurals/0602.md) — Unsluggishness
+- [Kural 603](../kurals/0603.md) — Unsluggishness
+- [Kural 604](../kurals/0604.md) — Unsluggishness
+- [Kural 605](../kurals/0605.md) — Unsluggishness
+- [Kural 606](../kurals/0606.md) — Unsluggishness
+- [Kural 607](../kurals/0607.md) — Unsluggishness
+- [Kural 608](../kurals/0608.md) — Unsluggishness
+- [Kural 609](../kurals/0609.md) — Unsluggishness
+- [Kural 610](../kurals/0610.md) — Unsluggishness
+- [Kural 611](../kurals/0611.md) — Manly Effort
+- [Kural 612](../kurals/0612.md) — Manly Effort
+- [Kural 613](../kurals/0613.md) — Manly Effort
+- [Kural 614](../kurals/0614.md) — Manly Effort
+- [Kural 615](../kurals/0615.md) — Manly Effort
+- [Kural 616](../kurals/0616.md) — Manly Effort
+- [Kural 617](../kurals/0617.md) — Manly Effort
+- [Kural 618](../kurals/0618.md) — Manly Effort
+- [Kural 619](../kurals/0619.md) — Manly Effort
+- [Kural 620](../kurals/0620.md) — Manly Effort
+- [Kural 621](../kurals/0621.md) — Hopefulness in Trouble
+- [Kural 623](../kurals/0623.md) — Hopefulness in Trouble
+- [Kural 624](../kurals/0624.md) — Hopefulness in Trouble
+- [Kural 625](../kurals/0625.md) — Hopefulness in Trouble
+- [Kural 631](../kurals/0631.md) — The Office of Minister of state
+- [Kural 640](../kurals/0640.md) — The Office of Minister of state
+- [Kural 651](../kurals/0651.md) — Purity in Action
+- [Kural 661](../kurals/0661.md) — Power in Action
+- [Kural 662](../kurals/0662.md) — Power in Action
+- [Kural 664](../kurals/0664.md) — Power in Action
+- [Kural 665](../kurals/0665.md) — Power in Action
+- [Kural 666](../kurals/0666.md) — Power in Action
+- [Kural 668](../kurals/0668.md) — Power in Action
+- [Kural 669](../kurals/0669.md) — Power in Action
+- [Kural 670](../kurals/0670.md) — Power in Action
+- [Kural 671](../kurals/0671.md) — Modes of Action
+- [Kural 672](../kurals/0672.md) — Modes of Action
+- [Kural 673](../kurals/0673.md) — Modes of Action
+- [Kural 674](../kurals/0674.md) — Modes of Action
+- [Kural 675](../kurals/0675.md) — Modes of Action
+- [Kural 676](../kurals/0676.md) — Modes of Action
+- [Kural 677](../kurals/0677.md) — Modes of Action
+- [Kural 678](../kurals/0678.md) — Modes of Action
+- [Kural 732](../kurals/0732.md) — The Land
+- [Kural 733](../kurals/0733.md) — The Land
+- [Kural 739](../kurals/0739.md) — The Land
+- [Kural 745](../kurals/0745.md) — The Fortification
+- [Kural 749](../kurals/0749.md) — The Fortification
+- [Kural 750](../kurals/0750.md) — The Fortification
+- [Kural 753](../kurals/0753.md) — Way of Accumulating Wealth
+- [Kural 758](../kurals/0758.md) — Way of Accumulating Wealth
+- [Kural 759](../kurals/0759.md) — Way of Accumulating Wealth
+- [Kural 760](../kurals/0760.md) — Way of Accumulating Wealth
+- [Kural 761](../kurals/0761.md) — The Excellence of an Army
+- [Kural 762](../kurals/0762.md) — The Excellence of an Army
+- [Kural 764](../kurals/0764.md) — The Excellence of an Army
+- [Kural 765](../kurals/0765.md) — The Excellence of an Army
+- [Kural 769](../kurals/0769.md) — The Excellence of an Army
+- [Kural 772](../kurals/0772.md) — Military Spirit
+- [Kural 774](../kurals/0774.md) — Military Spirit
+- [Kural 776](../kurals/0776.md) — Military Spirit
+- [Kural 779](../kurals/0779.md) — Military Spirit
+- [Kural 787](../kurals/0787.md) — Friendship
+- [Kural 789](../kurals/0789.md) — Friendship
+- [Kural 836](../kurals/0836.md) — Folly
+- [Kural 861](../kurals/0861.md) — The Might of Hatred
+- [Kural 862](../kurals/0862.md) — The Might of Hatred
+- [Kural 878](../kurals/0878.md) — Knowing the Quality of Hate
+- [Kural 901](../kurals/0901.md) — Being led by Women
+- [Kural 909](../kurals/0909.md) — Being led by Women
+- [Kural 971](../kurals/0971.md) — Greatness
+- [Kural 972](../kurals/0972.md) — Greatness
+- [Kural 975](../kurals/0975.md) — Greatness
+- [Kural 981](../kurals/0981.md) — Perfectness
+- [Kural 1021](../kurals/1021.md) — The Way of Maintaining the Family
+- [Kural 1022](../kurals/1022.md) — The Way of Maintaining the Family
+- [Kural 1023](../kurals/1023.md) — The Way of Maintaining the Family
+- [Kural 1024](../kurals/1024.md) — The Way of Maintaining the Family
+- [Kural 1027](../kurals/1027.md) — The Way of Maintaining the Family
+- [Kural 1028](../kurals/1028.md) — The Way of Maintaining the Family
+- [Kural 1029](../kurals/1029.md) — The Way of Maintaining the Family
+- [Kural 1030](../kurals/1030.md) — The Way of Maintaining the Family
+- [Kural 1031](../kurals/1031.md) — Farming
+- [Kural 1032](../kurals/1032.md) — Farming
+- [Kural 1033](../kurals/1033.md) — Farming
+- [Kural 1034](../kurals/1034.md) — Farming
+- [Kural 1035](../kurals/1035.md) — Farming
+- [Kural 1036](../kurals/1036.md) — Farming
+- [Kural 1037](../kurals/1037.md) — Farming
+- [Kural 1038](../kurals/1038.md) — Farming
+- [Kural 1039](../kurals/1039.md) — Farming
+- [Kural 1040](../kurals/1040.md) — Farming
+- [Kural 1063](../kurals/1063.md) — The Dread of Mendicancy
+- [Kural 1065](../kurals/1065.md) — The Dread of Mendicancy
